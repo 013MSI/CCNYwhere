@@ -1,0 +1,63 @@
+# Copy this file to /openapi.yaml when the first HTTP route is added.
+# Keep /openapi.yaml in sync with every route change in the same pull request.
+# Spec: OpenAPI 3.1. YAML is the stored format.
+
+openapi: 3.1.0
+info:
+  title: CCNYwhere API
+  summary: Indoor navigation API for The City College of New York.
+  description: |
+    HTTP contract for CCNYwhere. Paths, request bodies, and responses in this
+    file are the source of truth for clients and for API docs.
+  version: 0.1.0
+servers:
+  - url: http://localhost:{port}
+    description: Local development
+  - url: https://{production-host}
+    description: Production
+tags:
+  - name: {tag}
+    description: {What this group of routes does}
+paths:
+  /{resource}/{id}:
+    get:
+      tags: [{tag}]
+      summary: {Short summary}
+      operationId: {camelCaseUniqueId}
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: {What the id identifies}
+          schema:
+            type: string
+          example: {example-id}
+      responses:
+        "200":
+          description: {Success meaning}
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/{SchemaName}"
+        "404":
+          description: {Resource} not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+components:
+  schemas:
+    Error:
+      type: object
+      required: [code, message]
+      properties:
+        code:
+          type: string
+        message:
+          type: string
+    "{SchemaName}":
+      type: object
+      required: [id]
+      properties:
+        id:
+          type: string

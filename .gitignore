@@ -1,0 +1,17 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors and local agent state
+.cursor/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
