@@ -34,7 +34,13 @@ Just open the map and find your way.
 
 ## Built With
 
-*Update this section as the project develops.*
+The chosen stack is recorded in [`docs/architecture.md`](docs/architecture.md). Application code has not been added yet.
+
+- Next.js on Azure Container Apps
+- Azure Database for PostgreSQL, Burstable for now
+- Cloudflare R2 with a custom-domain CDN
+- Better Auth, with account data in Postgres
+- Resend for verification and password-reset mail
 
 
 **Made with 💜 by CCNY students, for CCNY students.**

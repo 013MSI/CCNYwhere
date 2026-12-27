@@ -22,6 +22,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Product baseline page listing locked product decisions and open questions for later constraints.
 - Product constraints page recording the campus-peak student target, concurrent-user ranges, and related reliability and product limits.
 - Indoor-navigation design page and ADRs 0002 through 0009 for the hybrid graph, routing contract, published snapshots, authoring, imagery delivery, router cache, and catalog search.
+- Whole-project stack recorded in architecture and ADRs 0010 through 0014: Next.js on Azure Container Apps, Azure Database for PostgreSQL on Burstable for now, Cloudflare R2 with a custom-domain CDN, Better Auth, and Resend.
+- System architecture and request-lifecycle diagrams covering containers, student navigation, signed-in contributions, and publish.
 
 ### Changed
 

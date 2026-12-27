@@ -66,3 +66,8 @@ The `#` title is a short phrase that names the decision, for example `Use OpenAP
 | [0007](0007-current-and-next-checkpoint-imagery.md) | Load current and next checkpoint imagery | accepted |
 | [0008](0008-in-process-router-snapshot-cache.md) | In-process router snapshot cache | accepted |
 | [0009](0009-published-catalog-search-in-database.md) | Published catalog search in the relational database | accepted |
+| [0010](0010-nextjs-on-azure-container-apps.md) | Next.js on Azure Container Apps | accepted |
+| [0011](0011-azure-database-for-postgresql.md) | Azure Database for PostgreSQL | accepted |
+| [0012](0012-cloudflare-r2-custom-domain-cdn.md) | Cloudflare R2 with a custom-domain CDN | accepted |
+| [0013](0013-better-auth-and-resend.md) | Better Auth and Resend | accepted |
+| [0014](0014-burstable-postgres-now.md) | Burstable Postgres for now | accepted |

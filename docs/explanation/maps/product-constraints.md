@@ -8,7 +8,7 @@ This page records the load, reliability, and product limits that CCNYwhere must 
 
 [`product-vision.md`](product-vision.md) describes the intended student experience. [`product-baseline.md`](product-baseline.md) lists the locked product decisions and the open questions that constraints must not invent. This page turns those facts into limits for later system design. The living system map is [`architecture.md`](../../architecture.md). Indoor-navigation design lives in [`../routing/navigation-design.md`](../routing/navigation-design.md).
 
-Application code and a chosen stack do not exist yet. These constraints describe what the product must withstand. They do not pick Next.js, Azure, a database, or a routing library.
+Application code does not exist yet. These constraints describe what the product must withstand. The chosen stack is in [`architecture.md`](../../architecture.md).
 
 The chosen load target is **campus-peak student use**: first-weeks class-change peaks across the CCNY student body, with a buffer for A. Philip Randolph Campus High School students and campus visitors. The first walking-level slice can still cover one building.
 
@@ -139,7 +139,6 @@ Do not invent these in a design:
 | Office reviews in the first version | Offices may stay factual at first. |
 | Floor-plan and room-list sources | Top-down maps and search need a data source. |
 | 360-capture ownership and permission | Walking level depends on imagery the team can legally keep current. |
-| Stack, hosting, and data-store providers | Navigation design names logical stores. Specific vendors belong in whole-project architecture work. |
 
 ## Why it is this way
 
@@ -151,7 +150,7 @@ Guest search and routing keep a late student or visitor from hitting a sign-in w
 
 Walking-level imagery is constrained separately from search and routing because it dominates bandwidth and storage. The first slice stays sparse so the team can prove checkpoints in one building.
 
-Open product facts stay open so a constraint or a design cannot smuggle in a building choice, a data source, or a stack.
+Open product facts stay open so a constraint or a design cannot smuggle in a building choice or a data source. The chosen stack is in [`architecture.md`](../../architecture.md).
 
 ## Related
 

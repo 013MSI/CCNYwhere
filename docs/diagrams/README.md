@@ -8,7 +8,7 @@ Copy [`../templates/diagram.md`](../templates/diagram.md) when a diagram needs i
 
 | Page | Area | What it covers |
 | --- | --- | --- |
-| — | — | No standalone diagram files yet. Inline diagrams in `architecture.md` or an ADR do not need a row here. |
+| [`system-architecture-and-request-lifecycle.md`](system-architecture-and-request-lifecycle.md) | `ops` | Chosen containers and the main student, contribution, and publish request paths |
 
 Rules:
 

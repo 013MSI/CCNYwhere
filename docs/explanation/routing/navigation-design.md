@@ -8,7 +8,7 @@ This page records the chosen indoor-navigation design: stored data, graph author
 
 [`../maps/product-vision.md`](../maps/product-vision.md) describes the student experience. [`../maps/product-baseline.md`](../maps/product-baseline.md) locks the navigation jobs. [`../maps/product-constraints.md`](../maps/product-constraints.md) sets campus-peak load, correctness, and connectivity limits. This page is the system design for the primary feature. The living system map is [`../../architecture.md`](../../architecture.md).
 
-Application code and specific providers are still open. This design names logical stores and runtime behavior. It does not pick a database vendor, object-store vendor, or host.
+Application code has not been added yet. This design names logical stores and runtime behavior. The chosen database, object store, and host are in [`../../architecture.md`](../../architecture.md).
 
 ## How it works
 
@@ -122,7 +122,6 @@ Do not invent these in later design:
 - First walking-level building
 - Floor-plan and room-list sources
 - 360-capture ownership and permission
-- Specific database, object-store, and hosting providers
 
 ## Why it is this way
 
@@ -142,11 +141,14 @@ An in-process cache avoids a database or external-cache hop on every route. See 
 
 Catalog search in the relational database keeps search and publish on one source of truth. See [ADR-0009](../../decisions/0009-published-catalog-search-in-database.md).
 
+The chosen providers for that design are Azure Database for PostgreSQL, Cloudflare R2 with a custom-domain CDN, and Azure Container Apps. See [ADR-0010](../../decisions/0010-nextjs-on-azure-container-apps.md), [ADR-0011](../../decisions/0011-azure-database-for-postgresql.md), and [ADR-0012](../../decisions/0012-cloudflare-r2-custom-domain-cdn.md).
+
 ## Related
 
 - [`../maps/product-vision.md`](../maps/product-vision.md)
 - [`../maps/product-baseline.md`](../maps/product-baseline.md)
 - [`../maps/product-constraints.md`](../maps/product-constraints.md)
 - [`../../architecture.md`](../../architecture.md)
+- [`../../diagrams/system-architecture-and-request-lifecycle.md`](../../diagrams/system-architecture-and-request-lifecycle.md)
 - [`../../glossary.md`](../../glossary.md)
 - [`../../decisions/README.md`](../../decisions/README.md)
