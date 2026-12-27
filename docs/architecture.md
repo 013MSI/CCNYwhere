@@ -6,7 +6,7 @@ The project does not have application code yet. Replace the placeholders below w
 
 ## Overview
 
-CCNYwhere is an indoor navigation app for The City College of New York. It helps people find rooms, routes, and campus places inside buildings. The intended student experience is recorded in [`explanation/product-vision.md`](explanation/product-vision.md). Locked product decisions for later constraints are in [`explanation/product-baseline.md`](explanation/product-baseline.md).
+CCNYwhere is an indoor navigation app for The City College of New York. It helps people find rooms, routes, and campus places inside buildings. The intended student experience is recorded in [`explanation/maps/product-vision.md`](explanation/maps/product-vision.md). Locked product decisions are in [`explanation/maps/product-baseline.md`](explanation/maps/product-baseline.md). Campus-peak limits are in [`explanation/maps/product-constraints.md`](explanation/maps/product-constraints.md). Indoor-navigation design is in [`explanation/routing/navigation-design.md`](explanation/routing/navigation-design.md).
 
 ```mermaid
 C4Context
@@ -54,3 +54,11 @@ No runtime yet. When the app is hosted, record environments, how it ships, and t
 ## Key decisions
 
 - [ADR-0001: Documentation layout and record formats](decisions/0001-documentation-layout-and-record-formats.md)
+- [ADR-0002: Hybrid indoor navigation graph](decisions/0002-hybrid-indoor-navigation-graph.md)
+- [ADR-0003: Server routing with a full navigation payload](decisions/0003-server-routing-full-navigation-payload.md)
+- [ADR-0004: Versioned published graph snapshots](decisions/0004-versioned-published-graph-snapshots.md)
+- [ADR-0005: Hard-fail routing checks and warn on missing imagery](decisions/0005-hard-fail-routing-warn-on-imagery.md)
+- [ADR-0006: In-app floor-plan editor](decisions/0006-in-app-floor-plan-editor.md)
+- [ADR-0007: Load current and next checkpoint imagery](decisions/0007-current-and-next-checkpoint-imagery.md)
+- [ADR-0008: In-process router snapshot cache](decisions/0008-in-process-router-snapshot-cache.md)
+- [ADR-0009: Published catalog search in the relational database](decisions/0009-published-catalog-search-in-database.md)

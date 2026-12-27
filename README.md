@@ -10,13 +10,14 @@ From locating classrooms and navigating hallways to discovering hidden study spo
 
 ## What We're Building
 
-Our goal is to create an interactive indoor map of CCNY that helps students navigate campus with ease. The fuller product vision is in [`docs/explanation/product-vision.md`](docs/explanation/product-vision.md). Locked product decisions are in [`docs/explanation/product-baseline.md`](docs/explanation/product-baseline.md).
+Our goal is to create an interactive indoor map of CCNY that helps students navigate campus with ease. The fuller product vision is in [`docs/explanation/maps/product-vision.md`](docs/explanation/maps/product-vision.md). Locked product decisions are in [`docs/explanation/maps/product-baseline.md`](docs/explanation/maps/product-baseline.md). Campus-peak limits are in [`docs/explanation/maps/product-constraints.md`](docs/explanation/maps/product-constraints.md). Indoor-navigation design is in [`docs/explanation/routing/navigation-design.md`](docs/explanation/routing/navigation-design.md).
 
 ### Indoor Navigation
 - Interactive maps of CCNY buildings and floors.
 - Explore hallways and locate classrooms, offices, and other campus spaces.
 - Find directions from one room to another.
 - Discover accessible routes where available.
+- Prefer an elevator or an escalator when a building has both.
 
 ### Discover Campus
 - Find study spots, lounges, and places to hang out.

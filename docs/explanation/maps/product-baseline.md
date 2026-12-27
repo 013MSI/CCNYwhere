@@ -6,7 +6,7 @@ This page lists the locked product decisions that constraints should be written 
 
 ## Context
 
-[`product-vision.md`](product-vision.md) describes the intended student experience. This baseline turns that vision into a checklist for the next step: product constraints. System design comes after those constraints. The living system map is [`architecture.md`](../architecture.md).
+[`product-vision.md`](product-vision.md) describes the intended student experience. This baseline turns that vision into a checklist for product constraints. Those constraints live in [`product-constraints.md`](product-constraints.md). Indoor-navigation design lives in [`../routing/navigation-design.md`](../routing/navigation-design.md). The living system map is [`architecture.md`](../../architecture.md).
 
 Use this page when a constraint needs a product fact. If a fact is listed as open, do not invent it in a constraint or a design.
 
@@ -20,10 +20,10 @@ Use this page when a constraint needs a product fact. If a fact is listed as ope
 | Primary function | Indoor navigation on a Google Maps-style campus map. |
 | Default view | Top-down campus and floor-plan map. |
 | Walking level | Discrete 360-degree checkpoints along a route. |
-| First walking-level slice | One high-confusion building; decision-point checkpoints; preview plus top-down walking; fall back to the map when imagery is missing. |
+| First walking-level slice | One high-confusion building; decision-point checkpoints, including escalators where present; preview plus top-down walking; fall back to the map when imagery is missing. |
 | Immersive view | Stretch feature. Route playback of the same checkpoint imagery. |
 | Route start | Three options: pick a start place, drop a pin, or use a building entrance as the default start. |
-| Route options | Distinct routes, including shortest and accessible. Accessible routing is part of routing calculations. |
+| Route options | Distinct routes, including shortest and accessible. Accessible routing is part of routing calculations. When a building has both an elevator and an escalator, the student can prefer elevator or escalator. |
 | Between-building trips | Out of scope as a system-design driver for this phase. |
 | Discovery surface | Pins and category controls on the map. |
 | Place catalog | Team-created at first. Includes individual classrooms, offices, study areas, and other campus spaces. The catalog will be large. |
@@ -49,16 +49,9 @@ Use this page when a constraint needs a product fact. If a fact is listed as ope
 | Floor-plan and room-list sources | Top-down maps and search need a data source. |
 | 360-capture ownership and permission | Walking level depends on imagery the team can legally keep current. |
 
-### What constraints should cover next
+### Constraints written from this baseline
 
-Write constraints against the locked decisions above. At minimum, cover:
-
-- A lost student can search a place, start a route in any of the three start modes, and follow a shortest or accessible route on mobile web.
-- Place, classroom, and account data stay correct enough to navigate.
-- Student photos and reviews stay hidden until approved.
-- Club events on the feed come from tagged club-leader accounts or the campus calendar option.
-- Identity can later move from simple platform accounts to a required CCNY login.
-- The product can grow from mobile web toward a native mobile client.
+[`product-constraints.md`](product-constraints.md) records the campus-peak student target and the limits that follow from the locked decisions above.
 
 ## Why it is this way
 
@@ -68,11 +61,15 @@ Identity is modular because the first account system is intentionally simple. A 
 
 Accessible routes are a product requirement and a routing requirement. The student needs a distinct option, and the route calculation has to know which paths avoid stairs.
 
+Elevator versus escalator preference is a separate routing input. Accessible routing still prefers the step-free path. The elevator or escalator choice applies when the student is choosing among vertical options the building actually has.
+
 Between-building trips stay out of the current design scope so indoor navigation, place data, and mobile web can be constrained first.
 
 ## Related
 
 - [`product-vision.md`](product-vision.md)
-- [`architecture.md`](../architecture.md)
-- [`glossary.md`](../glossary.md)
-- [`README.md`](../../README.md)
+- [`product-constraints.md`](product-constraints.md)
+- [`../routing/navigation-design.md`](../routing/navigation-design.md)
+- [`architecture.md`](../../architecture.md)
+- [`glossary.md`](../../glossary.md)
+- [`README.md`](../../../README.md)

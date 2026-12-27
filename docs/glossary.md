@@ -24,5 +24,10 @@ Project terms. Add a row when a word has a CCNYwhere-specific meaning.
 | Place card | The panel that opens when a student taps a pin, showing place facts, photos, reviews, and actions such as Directions and Save. |
 | Hold for review | Moderation rule: student photos and reviews stay hidden until the team approves them. |
 | Accessible route | A distinct route option that prefers paths a student can use without stairs. |
+| Elevator or escalator preference | A student routing choice used when a building has both an elevator and an escalator. Accessible routing still prefers the step-free path. |
 | Club leader | An account tag that lets a student submit club events to the feed. |
-| Product baseline | [`explanation/product-baseline.md`](explanation/product-baseline.md). Locked product decisions used to write constraints. |
+| Product baseline | [`explanation/maps/product-baseline.md`](explanation/maps/product-baseline.md). Locked product decisions used to write constraints. |
+| Product constraints | [`explanation/maps/product-constraints.md`](explanation/maps/product-constraints.md). Campus-peak load, reliability, and product limits used for system design. |
+| Campus-peak student target | Constraint target: first-weeks class-change peaks across the CCNY student body, with a buffer for Randolph students and visitors. |
+| Published graph snapshot | An immutable numbered copy of a building graph that the router reads. Draft edits stay unpublished until validation passes. |
+| Navigation design | [`explanation/routing/navigation-design.md`](explanation/routing/navigation-design.md). Chosen indoor graph, routing contract, and walking-level delivery. |

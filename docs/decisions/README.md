@@ -58,3 +58,11 @@ The `#` title is a short phrase that names the decision, for example `Use OpenAP
 | ADR | Title | Status |
 | --- | --- | --- |
 | [0001](0001-documentation-layout-and-record-formats.md) | Documentation layout and record formats | accepted |
+| [0002](0002-hybrid-indoor-navigation-graph.md) | Hybrid indoor navigation graph | accepted |
+| [0003](0003-server-routing-full-navigation-payload.md) | Server routing with a full navigation payload | accepted |
+| [0004](0004-versioned-published-graph-snapshots.md) | Versioned published graph snapshots | accepted |
+| [0005](0005-hard-fail-routing-warn-on-imagery.md) | Hard-fail routing checks and warn on missing imagery | accepted |
+| [0006](0006-in-app-floor-plan-editor.md) | In-app floor-plan editor | accepted |
+| [0007](0007-current-and-next-checkpoint-imagery.md) | Load current and next checkpoint imagery | accepted |
+| [0008](0008-in-process-router-snapshot-cache.md) | In-process router snapshot cache | accepted |
+| [0009](0009-published-catalog-search-in-database.md) | Published catalog search in the relational database | accepted |

@@ -6,7 +6,7 @@ This page records what CCNYwhere is meant to be as a product: who it serves, wha
 
 ## Context
 
-CCNYwhere is indoor navigation for The City College of New York. The public summary lives in the root [`README.md`](../../README.md). The living system map is [`architecture.md`](../architecture.md). Locked product decisions used to write constraints live in [`product-baseline.md`](product-baseline.md). Application code and a chosen stack do not exist yet. This page defines the product so later constraints, outlines, and system design can follow from it.
+CCNYwhere is indoor navigation for The City College of New York. The public summary lives in the root [`README.md`](../../../README.md). The living system map is [`architecture.md`](../../architecture.md). Locked product decisions used to write constraints live in [`product-baseline.md`](product-baseline.md). The campus-peak limits live in [`product-constraints.md`](product-constraints.md). The indoor-navigation design lives in [`../routing/navigation-design.md`](../routing/navigation-design.md). Application code and a chosen stack do not exist yet. This page defines the product so later constraints, outlines, and system design can follow from it.
 
 The product should feel like Google Maps tailored to a university campus: search a place, see it on a map, get a route, and recognize the path in the real building.
 
@@ -48,6 +48,8 @@ A route can start in three ways:
 
 The product offers distinct route options, including a shortest route and an accessible route. Accessible routing prefers paths that avoid stairs when the student asks for that option.
 
+When a building has both an elevator and an escalator, the student can set a preference for elevator or escalator. Routing uses that preference on the vertical parts of the path. Accessible routing still prefers the step-free path.
+
 During navigation, the student can stay on the top-down route or switch to walking level. Walking level is the indoor equivalent of Google Maps street level: 360-degree views at checkpoints along the path, so the student can see where to go and where to turn.
 
 Each checkpoint is a discrete vantage point. Moving to the next checkpoint jumps to a new position a short distance away. The student can look around in 360 degrees at that point.
@@ -62,7 +64,7 @@ The first walking-level version covers one high-confusion building. NAC is the l
 
 In that slice:
 
-- Checkpoints sit at decision points: entrances, intersections, stairs, elevator lobbies, and destination doors.
+- Checkpoints sit at decision points: entrances, intersections, stairs, elevator lobbies, escalators, and destination doors.
 - The student previews the route before walking.
 - During the walk, the student uses the top-down map plus the same checkpoints at turns.
 - Missing imagery on part of a route falls back to the top-down map.
@@ -152,7 +154,7 @@ Students get lost indoors because hallways look alike and floor plans hide the l
 
 Top-down stays the default because it answers “where am I on this floor?” Walking level answers “what will I see when I get there?”
 
-Three route-start options cover the lost-student cases: “I know where I am,” “I only know this spot,” and “start me from the entrance.” Distinct accessible routes matter because the shortest path and the usable path are often different indoors.
+Three route-start options cover the lost-student cases: “I know where I am,” “I only know this spot,” and “start me from the entrance.” Distinct accessible routes matter because the shortest path and the usable path are often different indoors. Elevator versus escalator preference matters in buildings that offer both, because students do not all want the same vertical path.
 
 Discovery stays on map pins so the product remains a navigation tool. The feed is available when the student wants events and highlights, without becoming the home screen. Club-leader submissions and a campus calendar give that feed real event sources.
 
@@ -166,11 +168,13 @@ Mobile web comes first because a student can open it between classes without ins
 
 The first walking-level slice stays small so capture, recognition, and route preview can be proven in one confusing building before coverage grows. Immersive video stays a stretch feature because it depends on that same checkpoint imagery and on a working route.
 
-Stack, hosting, and data-store choices are still open. Those belong in later architecture work, after product constraints are written down from [`product-baseline.md`](product-baseline.md).
+The indoor-navigation design is in [`../routing/navigation-design.md`](../routing/navigation-design.md). Specific stack, hosting, and data-store providers are still open. Those belong in later architecture work for the whole project.
 
 ## Related
 
 - [`product-baseline.md`](product-baseline.md)
-- [`README.md`](../../README.md)
-- [`architecture.md`](../architecture.md)
-- [`glossary.md`](../glossary.md)
+- [`product-constraints.md`](product-constraints.md)
+- [`../routing/navigation-design.md`](../routing/navigation-design.md)
+- [`README.md`](../../../README.md)
+- [`architecture.md`](../../architecture.md)
+- [`glossary.md`](../../glossary.md)
