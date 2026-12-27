@@ -6,7 +6,7 @@ The project does not have application code yet. Replace the placeholders below w
 
 ## Overview
 
-CCNYwhere is an indoor navigation app for The City College of New York. It helps people find rooms, routes, and campus places inside buildings.
+CCNYwhere is an indoor navigation app for The City College of New York. It helps people find rooms, routes, and campus places inside buildings. The intended student experience is recorded in [`explanation/product-vision.md`](explanation/product-vision.md). Locked product decisions for later constraints are in [`explanation/product-baseline.md`](explanation/product-baseline.md).
 
 ```mermaid
 C4Context

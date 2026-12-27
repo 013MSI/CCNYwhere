@@ -18,6 +18,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `.gitignore` for local env files, OS junk, editor state, and `.cursor/`.
 - Conventional Commit message standard and template, aligned with branch types and areas.
 - Pull request template and standard for titles, bodies, and merges into `main`.
+- Product vision page describing the intended CCNYwhere student experience, including the first walking-level slice.
+- Product baseline page listing locked product decisions and open questions for later constraints.
+
+### Changed
+
+- Product vision now includes place cards, student reviews and photos, first-class office destinations, and hold-for-review moderation.
+- Product vision now includes simple accounts, three route-start options, accessible routes, classroom places, club-leader event submissions, and mobile web as the first client.
 
 ## [0.1.0] - 2026-12-25
 

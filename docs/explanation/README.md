@@ -10,4 +10,5 @@ The living system map is [`../architecture.md`](../architecture.md). Decision ra
 
 | Page | Area | What it covers |
 | --- | --- | --- |
-| — | — | No explanation pages yet. |
+| [`product-vision.md`](product-vision.md) | `maps` | Who CCNYwhere is for, the intended student experience, place cards, and the first walking-level slice |
+| [`product-baseline.md`](product-baseline.md) | `maps` | Locked product decisions and open questions used to write constraints |

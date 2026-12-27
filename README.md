@@ -10,7 +10,7 @@ From locating classrooms and navigating hallways to discovering hidden study spo
 
 ## What We're Building
 
-Our goal is to create an interactive indoor map of CCNY that helps students navigate campus with ease.
+Our goal is to create an interactive indoor map of CCNY that helps students navigate campus with ease. The fuller product vision is in [`docs/explanation/product-vision.md`](docs/explanation/product-vision.md). Locked product decisions are in [`docs/explanation/product-baseline.md`](docs/explanation/product-baseline.md).
 
 ### Indoor Navigation
 - Interactive maps of CCNY buildings and floors.
