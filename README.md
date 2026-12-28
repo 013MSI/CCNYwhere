@@ -33,7 +33,7 @@ Just open the map and find your way.
 
 ## Built With
 
-*Update this section as the project develops.*
+The [local walkthrough prototype](docs/how-to/build-a-walkthrough-review.md) uses Swift and Python for video processing and a browser editor for reviewing hand-traced layouts and sparse scans.
 
 
 **Made with 💜 by CCNY students, for CCNY students.**

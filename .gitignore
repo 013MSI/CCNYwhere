@@ -15,3 +15,24 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Local video recordings
+*.[mM][pP]4
+*.[mM][oO][vV]
+
+# Private inputs, generated reviews and label exports
+/videos/
+/output/
+*-labels.json
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local reconstruction databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
