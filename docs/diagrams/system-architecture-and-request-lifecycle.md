@@ -10,182 +10,62 @@ Application code has not been added yet. These diagrams record the chosen design
 
 ## System architecture
 
-C4 context: people and external systems around CCNYwhere.
+### 4. Who uses CCNYwhere and which services it calls
 
-```mermaid
-C4Context
-title CCNYwhere system context
-Person(student, "Student or visitor", "Finds a room, place, or club event")
-Person(team, "Team editor or moderator", "Authors the graph and reviews contributions")
-System(ccnywhere, "CCNYwhere", "Indoor maps, routing, accounts, and campus places")
-System_Ext(campus, "Campus data sources", "Building, floor, and room information; sources still open")
-System_Ext(cdn, "Cloudflare R2 and CDN", "Published floor plans, 360s, and approved photos")
-System_Ext(resend, "Resend", "Verification and password-reset mail")
-Rel(student, ccnywhere, "Searches, routes, and uses signed-in tools")
-Rel(team, ccnywhere, "Edits drafts, publishes, and moderates")
-Rel(ccnywhere, campus, "Reads map and room data")
-Rel(student, cdn, "Loads published files")
-Rel(ccnywhere, cdn, "Stores files and mints signed URLs")
-Rel(ccnywhere, resend, "Sends account mail")
-```
+Students and visitors look up rooms, places and events. Club leaders submit events, editors publish maps, and moderators review contributions.
 
-C4 container: the chosen hosts and stores. Replicas are copies of the same Next.js image. Each replica keeps its own in-process published-graph cache.
+![Students find rooms, club leaders submit events, and editors and moderators manage content. The app connects to campus data, Cloudflare and Resend.](assets/people-and-services.svg)
 
-```mermaid
-C4Container
-title CCNYwhere containers
-Person(student, "Student or visitor", "Uses mobile web")
-Person(team, "Team editor or moderator", "Uses the in-app editor and moderation tools")
-Container(app, "Next.js app", "Azure Container Apps, min replicas >= 1", "Website, search, server routing, accounts, editor, publish, moderation")
-ContainerDb(cache, "Published graph cache", "In-process memory on each replica", "Current snapshot for routing")
-ContainerDb(db, "PostgreSQL", "Azure Database for PostgreSQL, Burstable", "Catalog, drafts, snapshots, accounts, reviews, feed")
-Container(cdn, "CDN", "Cloudflare custom domain", "Caches published files")
-Container(r2pub, "Published object store", "Cloudflare R2 public bucket", "Floor-plan files, 360s, approved photos")
-Container(r2priv, "Pending photo store", "Cloudflare R2 private bucket", "Unapproved student photos")
-System_Ext(resend, "Resend", "Account mail")
-Rel(student, app, "HTTPS: search, route, place card, account")
-Rel(team, app, "HTTPS: editor, publish, moderation")
-Rel(app, cache, "Reads and reloads snapshot")
-Rel(app, db, "SQL on port 5432")
-Rel(app, r2pub, "Writes published objects")
-Rel(app, r2priv, "Mints signed upload and review URLs")
-Rel(student, cdn, "Loads published floor plans, 360s, approved photos")
-Rel(cdn, r2pub, "Origin read on cache miss")
-Rel(student, r2priv, "Uploads pending photo with signed URL")
-Rel(app, resend, "Sends verification and reset mail")
-```
+### 5. What stays inside the app and what crosses the network
+
+Each replica runs the same Next.js image with Better Auth and its own copy of the published routing graph in memory. Browsers use the CDN for public files and short-lived signed URLs for private uploads and reviews.
+
+![Better Auth and the graph cache run inside Next.js. PostgreSQL stores records. The CDN reads published files from R2. Student uploads and moderator reads use signed links to private R2.](assets/app-and-storage.svg)
 
 ## Request lifecycle
 
-Student navigation: search and routing go to the Next.js app. Pathfinding runs on the server against the in-process snapshot. Published floor-plan files and 360s load from the CDN.
+### 6. Finding Room 104 without signing in
 
-```mermaid
-sequenceDiagram
-  actor Student
-  participant App as Next.js on Container Apps
-  participant Cache as In-process snapshot cache
-  participant Db as Azure Postgres
-  participant Cdn as Cloudflare CDN
-  participant R2 as R2 published bucket
+Room 104 and the floor plan are examples. The student can start walking as soon as the route appears on the map.
 
-  Student->>App: Open map for building and floor
-  App->>Db: Read published pins and graph version
-  Db-->>App: Pins, version
-  App-->>Student: Pins and graph version
-  Student->>Cdn: Published floor-plan file
-  alt CDN hit
-    Cdn-->>Student: Floor-plan file
-  else CDN miss
-    Cdn->>R2: Fetch floor-plan file
-    R2-->>Cdn: Floor-plan file
-    Cdn-->>Student: Floor-plan file
-  end
+![A student selects an example room, follows the route from the entrance and checks the final turn in a 360° view. The map remains usable if imagery is missing.](assets/student-navigation.svg)
 
-  Student->>App: Typed place query
-  App->>Db: Search published catalog
-  Db-->>App: Place suggestions
-  App-->>Student: Suggestions
-  Note over Student: Pin tap already has a place id. A dropped pin stays on the phone until the route request.
+Next.js returns the pins and graph version. The browser loads the floor plan separately from the CDN. A typed search queries the published catalog in PostgreSQL. A tapped pin already has a place ID, and a dropped pin stays on the phone until the student requests a route.
 
-  Student->>App: Route request: start, destination, preferences, last graph version
-  App->>Cache: Read current published snapshot
-  alt Cache empty after start or restart
-    Cache->>Db: Load current published snapshot
-    Db-->>Cache: Nodes, edges, checkpoints, version
-  end
-  Cache-->>App: Snapshot
-  Note over App: Snap start and destination. Compute one route on the server. No 360 bytes in the payload.
-  App-->>Student: Full navigation payload
-  Note over Student: Draw the top-down route. Walking can start here.
+Next.js calculates one route from the graph in memory, loading the snapshot from PostgreSQL if the cache is empty. In walking view, the browser loads the current 360° image and prefetches only the next one. The [route lifecycle](../explanation/routing/navigation-design.md#route-lifecycle) details the request and response.
 
-  Student->>Cdn: Current checkpoint 360
-  Cdn-->>Student: Current 360
-  Student->>Cdn: Prefetch next checkpoint 360
-  Cdn-->>Student: Next 360
-  Note over Student: Arrow tap uses neighbor data already in the payload. Missing or late 360 leaves the top-down route on screen.
-```
+### 7A. How sign-in works
 
-Signed-in place card, contribution, and account mail. Guests can still search and route. Saves, recents, reviews, photos, and club-leader tools need an account.
+Saving places, viewing recents, posting reviews, uploading photos and using club leader tools require an account. Better Auth stores accounts and sessions in PostgreSQL. Resend sends verification and password-reset emails.
 
-```mermaid
-sequenceDiagram
-  actor Student
-  actor Moderator
-  participant App as Next.js on Container Apps
-  participant Db as Azure Postgres
-  participant Cdn as Cloudflare CDN
-  participant Priv as R2 private bucket
-  participant Pub as R2 published bucket
-  participant Mail as Resend
+![Better Auth verifies the login inside Next.js and stores the session in PostgreSQL. Resend handles only verification and password resets.](assets/sign-in.svg)
 
-  Student->>App: Sign up or sign in
-  App->>Db: Better Auth account and session rows
-  App->>Mail: Verification or password-reset mail
-  Mail-->>Student: Account email
+### 7B. What you can do on a place card
 
-  Student->>App: Open place card
-  App->>Db: Published place, approved reviews, photo metadata
-  Db-->>App: Place card data
-  App-->>Student: Place card
-  Student->>Cdn: Approved photos
-  Cdn-->>Student: Photos
+Next.js reads published place details, approved reviews and photo metadata from PostgreSQL. The browser loads approved photos from the CDN. Saved places are private, and new reviews wait for moderation.
 
-  Student->>App: Save place or submit review
-  App->>Db: Save row, or review held for approval
+![The place card shows published details, approved reviews and photos. Signed-in students can save a place privately or submit a review for moderation.](assets/place-card.svg)
 
-  Student->>App: Request photo upload
-  App-->>Student: Short-lived signed PUT URL
-  Student->>Priv: Upload pending photo
-  Moderator->>App: Review pending contribution
-  App->>Priv: Signed read of pending photo
-  Priv-->>Moderator: Pending photo
-  alt Approved
-    App->>Pub: Publish photo object
-    App->>Db: Mark approved
-  else Rejected
-    App->>Db: Keep hidden
-  end
-```
+### 7C. How a student photo becomes public
 
-Authoring and publish: students keep routing on the current snapshot while the team edits a draft. A successful publish writes the next snapshot, then each replica reloads its cache.
+Next.js gives the student a signed PUT URL to upload a photo to private R2 storage and gives the moderator a separate signed GET URL to inspect it. Both links expire.
 
-```mermaid
-sequenceDiagram
-  actor Team
-  actor Student
-  participant App as Next.js replica
-  participant Db as Azure Postgres
-  participant Cache as In-process snapshot cache
-  participant R2 as R2 published bucket
-  participant Cdn as Cloudflare CDN
+![Next.js provides separate signed links for upload and review. Pending photos stay in private R2. Only approved photos appear on the public place card.](assets/photo-review.svg)
 
-  Team->>App: Edit draft graph, places, and checkpoints
-  App->>Db: Write draft rows only
-  Team->>App: Upload floor plan or 360
-  App->>R2: Store versioned object
-  Team->>App: Publish
-  App->>Db: Run routing checks
-  alt Checks fail
-    App-->>Team: Publish blocked. Last snapshot stays current.
-  else Checks pass
-    App->>Db: Write immutable numbered snapshot and point current at it
-    App->>Cache: Reload published snapshot
-    Note over App: Other replicas reload on their next publish notice or restart. Brief version skew is accepted.
-    App-->>Team: Publish succeeded
-  end
+On approval, Next.js publishes the photo to the public R2 bucket and marks it approved in PostgreSQL. Rejected photos stay private.
 
-  Student->>App: New route request
-  App->>Cache: Read current snapshot
-  Cache-->>App: New or previous version
-  App-->>Student: Route payload with graph version
-  Student->>Cdn: Floor plan or 360 for that versioned key
-  Cdn-->>Student: Published file
-```
+### 8. Publishing a map while students are walking
+
+Editors work on drafts while students use the current map. Routing errors block publication and leave the current snapshot in place. Missing images trigger warnings.
+
+![Routing errors block publication. Missing images produce warnings. After publication each replica reloads its graph, and students can finish routes already on their phones.](assets/map-publishing.svg)
+
+On publication, PostgreSQL stores a new immutable, numbered snapshot and marks it current. Replicas reload their caches after a publish or rollback and can briefly serve different versions. Each route names the graph version it used. The browser loads the corresponding versioned files through the CDN.
 
 ## Notes
 
 - Update this source in the same change that alters the structure it shows.
-- Prefer Mermaid. GitHub renders these diagrams.
+- See [all ten diagrams](README.md) or open the [editable SVGs](assets/).
 - The phone never opens a Postgres connection and never computes the official route.
 - Search, routing, accounts, publish, moderation, and Resend calls run in the Next.js container.
 - There is no separate search engine, Redis cache, or extra routing container in the current design.

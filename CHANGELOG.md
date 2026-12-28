@@ -27,6 +27,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Redrew the architecture and navigation diagrams, including a room walkthrough and separate views of sign-in, place cards, and photo review.
 - Product vision now includes place cards, student reviews and photos, first-class office destinations, and hold-for-review moderation.
 - Product vision now includes simple accounts, three route-start options, accessible routes, classroom places, club-leader event submissions, and mobile web as the first client.
 - Product docs now include a student preference for elevator or escalator when a building has both.

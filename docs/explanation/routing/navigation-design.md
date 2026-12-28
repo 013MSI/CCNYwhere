@@ -65,54 +65,29 @@ The payload does not include 360 image bytes. Each routing server loads the curr
 
 This is the student route from open map to walking level, and what data moves at each step. Floor-plan loads stay separate from the route payload. 360 files stay separate from both.
 
-1. **Open the map.** The client asks for the published floor plan and pins for the current building and floor. The server returns published geometry and pin positions, plus the current graph version. The client caches that floor plan by building, floor, and version.
+1. **Open the map.** Next.js returns published pins and the graph version for the selected building and floor. The browser loads the floor plan from the Cloudflare CDN, which reads from R2 on a cache miss. The browser caches the plan by building, floor, and version.
 2. **Choose a destination.** Typed search sends the query to the server. The server searches published catalog rows and returns place suggestions. A pin tap already has a place id. A dropped pin stays on the client as building, floor, and coordinates until the route request.
 3. **Choose a start.** The student picks a start place, drops a start pin, or uses the building entrance.
 4. **Request one route.** The client sends start, destination, shortest or accessible, elevator or escalator preference when it applies, and the graph version it last saw. No account is required.
 5. **Compute on the server.** The router reads the current published snapshot from in-process memory. If the client version is stale, the response still uses the current snapshot and names that version. The router snaps start and destination, computes one path for the requested preferences, and builds the full navigation payload. It does not read 360 image bytes.
 6. **Return the payload.** The server sends graph version, snapped start and destination, ordered path, floor-plan line, checkpoint sequence, headings, neighbor arrows, image references, and missing-imagery flags. The client keeps that payload locally and draws the top-down route. The student can start walking from this view.
-7. **Enter walking level.** The client fetches the current checkpoint 360 from object storage by the image reference in the payload, then prefetches only the next checkpoint on the path. Ground arrows come from the payload already on the phone.
+7. **Enter walking level.** The browser uses the image references in the payload to load the current 360° view from the CDN and prefetch only the next one on the path. Ground arrows come from the payload already on the phone.
 8. **Advance.** An arrow tap uses the neighbor data already in the payload, jumps to that checkpoint, and fetches the next 360 if it is not already cached.
 9. **Fall back.** If a 360 is late or missing, the top-down route stays on screen.
 10. **Change preferences.** A new shortest, accessible, elevator, or escalator choice is a new route request. The client replaces the local payload with the new response.
-11. **Publish during a walk.** After publish or rollback, the router reloads the new snapshot. A student can finish the route already on the phone. A new route request gets the new graph version.
+11. **Publish during a walk.** A student can finish the route already on the phone. After a publish or rollback, replicas can briefly serve different versions as they reload. Each route response identifies the graph version used.
 
-```mermaid
-sequenceDiagram
-  participant Client
-  participant Catalog
-  participant Router
-  participant Cache as Snapshot cache
-  participant Store as Object storage
+#### 9. What travels in a route request and its reply
 
-  Client->>Catalog: floor plan and pins for building and floor
-  Catalog-->>Client: published plan, pins, graph version
-  Client->>Catalog: typed place query
-  Catalog-->>Client: published place suggestions
-  Client->>Router: start, destination, preferences, last graph version
-  Router->>Cache: read current published snapshot
-  Cache-->>Router: nodes, edges, checkpoints, version
-  Router-->>Client: full navigation payload, no 360 bytes
-  Client->>Store: current checkpoint image reference
-  Store-->>Client: 360 image
-  Client->>Store: prefetch next checkpoint image
-  Store-->>Client: next 360 image
-```
+The server returns a route with image references. The browser can draw the route before it downloads any 360° images.
 
-```mermaid
-flowchart TD
-  capture[Capture 360s and heading] --> place[Place checkpoints on floor plan]
-  place --> author[Author rooms, edges, and vertical flags]
-  author --> validate{Routing checks pass?}
-  validate -->|no| author
-  validate -->|yes| publish[Publish immutable snapshot]
-  publish --> cache[Router loads snapshot into memory]
-  search[Search or drop pin] --> route[Server computes one route]
-  cache --> route
-  route --> payload[Full navigation payload]
-  payload --> map[Top-down route]
-  payload --> walk[Current and next 360]
-```
+![The browser sends endpoints, route preferences and the last graph version. The server returns a versioned path, map line, checkpoints and image references. The browser fetches 360° images separately.](../../diagrams/assets/route-request.svg)
+
+#### 10. How a floor plan becomes a walkable route
+
+The example shows how an editor connects doors and junctions on a floor plan, then how the router uses those connections to find a path for the student.
+
+![An example floor shows checkpoint positions, walkable links and the resulting route. The router combines the published graph with the student’s endpoints and preferences.](../../diagrams/assets/floor-plan-to-route.svg)
 
 ### Still open
 

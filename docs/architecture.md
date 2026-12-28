@@ -10,47 +10,27 @@ CCNYwhere is an indoor navigation app for The City College of New York. It helps
 
 The chosen runtime is one Next.js container on Azure Container Apps, Azure Database for PostgreSQL on Burstable compute for now, Cloudflare R2 behind a custom-domain CDN, Better Auth in Postgres, and Resend for account mail.
 
-```mermaid
-C4Context
-title CCNYwhere system context
-Person(student, "Student or visitor", "Needs to find a room or place on campus")
-System(ccnywhere, "CCNYwhere", "Indoor maps and directions")
-System_Ext(campus, "Campus data sources", "Building, floor, and room information")
-System_Ext(r2, "Cloudflare R2 and CDN", "Floor plans, 360s, and photos")
-System_Ext(resend, "Resend", "Verification and password-reset mail")
-Rel(student, ccnywhere, "Searches and follows directions")
-Rel(ccnywhere, campus, "Reads map and room data")
-Rel(student, r2, "Loads published floor plans and 360s")
-Rel(ccnywhere, r2, "Stores files and mints signed URLs")
-Rel(ccnywhere, resend, "Sends account mail")
-```
-
 ## Diagrams
 
-Use the C4 model. Keep source in this file or in [`diagrams/`](diagrams/). Prefer Mermaid so GitHub can render it.
+### 1. Finding a room
 
-- **Context:** people and external systems. Keep the diagram above current.
-- **Container:** deployable units. The chosen units are below. Application code has not been added yet.
-- **Component:** major parts inside one container. Draw only when a container is hard to follow in prose.
-- **Code:** skip. The source and docstrings are the record at that level.
-- **Full architecture and request lifecycle:** [`diagrams/system-architecture-and-request-lifecycle.md`](diagrams/system-architecture-and-request-lifecycle.md).
+Students and visitors can find rooms and follow directions without signing in.
 
-```mermaid
-C4Container
-title CCNYwhere containers
-Person(student, "Student or visitor", "Uses mobile web")
-Container(app, "Next.js app", "Azure Container Apps", "Website, search, routing, accounts, editor, publish")
-ContainerDb(db, "PostgreSQL", "Azure Database for PostgreSQL, Burstable", "Catalog, graph, snapshots, accounts, reviews, feed")
-Container(r2, "Object storage", "Cloudflare R2", "Floor-plan files, 360s, photos")
-Container(cdn, "CDN", "Cloudflare custom domain", "Caches published files")
-System_Ext(resend, "Resend", "Account mail")
-Rel(student, app, "HTTPS")
-Rel(app, db, "SQL on port 5432")
-Rel(app, r2, "Stores objects and mints signed URLs")
-Rel(student, cdn, "Loads published floor plans and 360s")
-Rel(cdn, r2, "Origin reads on cache miss")
-Rel(app, resend, "Sends verification and reset mail")
-```
+![A student or visitor asks CCNYwhere for directions. The app reads campus maps and room lists and returns a route.](diagrams/assets/system-context.svg)
+
+### 2. How maps, images and account email reach students
+
+The browser loads published floor plans, 360° views and approved photos directly from Cloudflare. CCNYwhere uses Resend for account verification and password resets.
+
+![The browser loads published files directly from Cloudflare. CCNYwhere reads campus data, stores files in R2, signs URLs and uses Resend for account email.](diagrams/assets/system-context-services.svg)
+
+### 3. Where the app runs and the files live
+
+Next.js runs on Azure Container Apps and connects to PostgreSQL over TLS on port 5432. The Cloudflare CDN fetches published files from R2 on a cache miss.
+
+![The browser contacts Next.js over HTTPS and retrieves public media through the CDN. Next.js uses Azure PostgreSQL, Cloudflare R2 and Resend.](diagrams/assets/containers.svg)
+
+Continue with [System architecture and request lifecycle](diagrams/system-architecture-and-request-lifecycle.md) or browse [all ten diagrams](diagrams/README.md).
 
 ## Components
 
