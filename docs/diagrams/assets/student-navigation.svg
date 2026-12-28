@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="730" viewBox="0 0 736 584"
+     role="img" aria-labelledby="title description" font-family="Segoe UI, Arial, sans-serif"
+     font-size="15" font-weight="450" fill="#3c536b">
+  <title id="title">Finding Room 104 without signing in</title>
+  <desc id="description">A student selects an example room, follows the route from the entrance and checks the final turn in a 360° view. The map remains usable if imagery is missing.</desc>
+  <rect width="736" height="584" rx="12" fill="#fff" />
+
+  <g transform="translate(53.4 18) scale(0.8)">
+    <rect x="0" y="0" width="164" height="246" fill="#172a48" rx="22" />
+    <rect x="5" y="5" width="154" height="236" fill="#f5f9ff" rx="18" />
+    <rect x="61" y="9" width="42" height="6" fill="#172a48" rx="4" />
+    <path d="M60 234H104" stroke="#172a48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <rect x="13" y="25" width="138" height="31" fill="#ffffff" rx="9" stroke="#c1d0e3" stroke-width="1.1" />
+    <circle cx="29" cy="39" r="5.1" fill="none" stroke="#3c536b" stroke-width="1.7" />
+    <path d="M33 43l5 5" stroke="#3c536b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="48" y="46" fill="#11243d" font-weight="650">Room 104</text>
+    <rect x="13" y="67" width="138" height="119" fill="#ffffff" rx="1" stroke="#9cb3cc" stroke-width="1.4" />
+    <path d="M14 68H150V104H14Z M14 135H47V185H14Z M76 135H150V185H76Z" fill="#dae7f6" stroke-linejoin="round" />
+    <path d="M102 68H150V104H102Z" fill="#bfecdf" stroke-linejoin="round" />
+    <path d="M13 104H23 M34 104H55 M66 104H120 M132 104H151 M42 67V104M102 67V104M13 135H22 M33 135H47V186 M76 186V135H85 M96 135H123 M134 135H151 M112 135V186" stroke="#9cb3cc" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M54 186H70" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M122 146H140M122 151H140M122 156H140M122 161H140M122 166H140M122 171H140" stroke="#9cb3cc" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <circle cx="27" cy="85" r="4.5" fill="#97abc3" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="64" cy="85" r="4.5" fill="#97abc3" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="29" cy="158" r="4.5" fill="#97abc3" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="91" cy="158" r="4.5" fill="#97abc3" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="126" cy="86" r="17" fill="#98e2cc" />
+    <path d="M126 101Q114 90 114 82A12 12 0 1 1 138 82Q138 90 126 101" fill="#05866d" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" />
+    <circle cx="126" cy="82" r="4.6" fill="#ffffff" />
+    <text x="82" y="215" text-anchor="middle" font-size="14" font-weight="600">Floor 1</text>
+  </g>
+
+  <g transform="translate(302.4 18) scale(0.8)">
+    <rect x="0" y="0" width="164" height="246" fill="#172a48" rx="22" />
+    <rect x="5" y="5" width="154" height="236" fill="#f5f9ff" rx="18" />
+    <rect x="61" y="9" width="42" height="6" fill="#172a48" rx="4" />
+    <path d="M60 234H104" stroke="#172a48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <rect x="13" y="25" width="138" height="31" fill="#ffffff" rx="9" stroke="#c1d0e3" stroke-width="1.1" />
+    <circle cx="29" cy="40" r="5" fill="#ffffff" stroke="#1464dd" stroke-width="2.6" />
+    <text x="43" y="46" fill="#11243d" font-weight="650">Entrance</text>
+    <rect x="13" y="67" width="138" height="119" fill="#ffffff" rx="1" stroke="#9cb3cc" stroke-width="1.4" />
+    <path d="M14 68H150V104H14Z M14 135H47V185H14Z M76 135H150V185H76Z" fill="#dae7f6" stroke-linejoin="round" />
+    <path d="M102 68H150V104H102Z" fill="#bfecdf" stroke-linejoin="round" />
+    <path d="M13 104H23 M34 104H55 M66 104H120 M132 104H151 M42 67V104M102 67V104M13 135H22 M33 135H47V186 M76 186V135H85 M96 135H123 M134 135H151 M112 135V186" stroke="#9cb3cc" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M54 186H70" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M122 146H140M122 151H140M122 156H140M122 161H140M122 166H140M122 171H140" stroke="#9cb3cc" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M61 180V119H126V95" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M61 180V119H126V95" stroke="#1464dd" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <circle cx="61" cy="180" r="6.7" fill="#ffffff" stroke="#1464dd" stroke-width="3.5" />
+    <path d="M87 113L94 119 87 125" stroke="#1464dd" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M126 101Q114 90 114 82A12 12 0 1 1 138 82Q138 90 126 101" fill="#05866d" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" />
+    <circle cx="126" cy="82" r="4.6" fill="#ffffff" />
+    <text x="82" y="215" text-anchor="middle" fill="#155bb2" font-size="14" font-weight="650">To Room 104</text>
+  </g>
+
+  <g transform="translate(551.4 18) scale(0.8)">
+    <rect x="0" y="0" width="164" height="246" fill="#172a48" rx="22" />
+    <rect x="5" y="5" width="154" height="236" fill="#f5f9ff" rx="18" />
+    <rect x="61" y="9" width="42" height="6" fill="#172a48" rx="4" />
+    <path d="M60 234H104" stroke="#172a48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="82" y="43" text-anchor="middle" fill="#11243d" font-size="15.5" font-weight="680">360° view</text>
+    <g transform="translate(164 0) scale(-1 1)">
+      <rect x="12" y="56" width="140" height="164" fill="#cee1ed" rx="4" />
+      <path d="M12 56H152L97 106H68Z" fill="#dbe2ec" stroke-linejoin="round" />
+      <path d="M12 56L68 106V140L12 220Z" fill="#c0d4e7" stroke-linejoin="round" />
+      <path d="M152 56L97 106V140L152 220Z" fill="#ecdecb" stroke-linejoin="round" />
+      <path d="M12 220L68 140H97L152 220Z" fill="#aabfd2" stroke-linejoin="round" />
+      <path d="M68 106H97V140H68Z" fill="#cbdcea" stroke-linejoin="round" />
+      <path d="M72 109H92V139H72Z" fill="#caeffa" stroke="#9abbd0" stroke-width="1" stroke-linejoin="round" />
+      <path d="M82 109V139 M72 124H92" stroke="#88aec7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+      <path d="M21 81L48 101V168L21 206Z" fill="#465d7c" stroke-linejoin="round" />
+      <path d="M24 88L46 104V169L24 199Z" fill="#7491ae" stroke-linejoin="round" />
+      <path d="M28 101L41 109V138L28 140Z" fill="#c9e7f8" stroke-linejoin="round" />
+      <path d="M55 104L62 109V149L55 159Z" fill="#788fa5" stroke-linejoin="round" />
+      <path d="M107 102L144 75V208L107 155Z" fill="#594a44" stroke-linejoin="round" />
+      <path d="M111 106L140 85V201L111 158Z" fill="#aa7651" stroke-linejoin="round" />
+      <path d="M114 113L128 106V132L114 132Z" fill="#bddce7" stroke-linejoin="round" />
+      <circle cx="116" cy="144" r="2" fill="#f6dfab" />
+      <rect x="114" y="67" width="33" height="20" fill="#067361" rx="4" />
+      <path d="M60 61H105L99 70H67Z" fill="#fff" stroke-linejoin="round" />
+      <path d="M71 82H94L91 88H74Z" fill="#fff" stroke-linejoin="round" />
+      <path d="M39 182H126M57 156H108" stroke="#92aabd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+      <path d="M69 206L75 168H93L94 158L116 173L91 189L92 179H85L84 206Z" fill="#1464dd" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" />
+    </g>
+    <text x="33.5" y="82" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="720">104</text>
+  </g>
+  <path d="M198 116L289 116" stroke="#2b425c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#2b425c" transform="translate(289 116) rotate(0)" />
+  <path d="M447 116L538 116" stroke="#2b425c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#2b425c" transform="translate(538 116) rotate(0)" />
+  <text x="119" y="245" text-anchor="middle" fill="#11243d" font-size="18.5" font-weight="700" letter-spacing="-0.38">Choose a room</text>
+  <text x="119" y="269" text-anchor="middle" font-weight="440">Search for Room 104</text>
+  <text x="119" y="290" text-anchor="middle" font-weight="440">or tap its pin on the map.</text>
+  <text x="368" y="245" text-anchor="middle" fill="#11243d" font-size="18.5" font-weight="700" letter-spacing="-0.38">Get directions</text>
+  <text x="368" y="269" text-anchor="middle" font-weight="440">Start at the entrance. The app</text>
+  <text x="368" y="290" text-anchor="middle" font-weight="440">draws the route in blue.</text>
+  <text x="617" y="245" text-anchor="middle" fill="#11243d" font-size="18.5" font-weight="700" letter-spacing="-0.38">Follow the route</text>
+  <text x="617" y="269" text-anchor="middle" font-weight="440">Use the map or open a 360°</text>
+  <text x="617" y="290" text-anchor="middle" font-weight="440">view to check the final turn.</text>
+
+  <rect x="14" y="314" width="463" height="186" fill="#eef5ff" rx="12" stroke="#7ea8e2" stroke-width="1.4" />
+
+  <g transform="translate(28.5 327.5) scale(0.3125)">
+    <path d="M25 9H46L25 72H3Z" fill="#0671bb" />
+    <path d="M25 50H62L77 72H53Z" fill="#07569d" />
+    <path d="M35 9H56L77 72H56Z" fill="#159ee8" />
+  </g>
+  <text x="62" y="346" fill="#155bb2" font-weight="700">Microsoft Azure</text>
+
+  <rect x="495" y="314" width="227" height="186" fill="#e9f8f4" rx="12" stroke="#69b7a9" stroke-width="1.4" />
+
+  <g transform="translate(507 321) scale(0.475)">
+    <path d="M1 57C1 50 5 45 12 44A12 12 0 0 1 29 31 20 20 0 0 1 67 37L62 49 35 50 59 52 56 58H2Z" fill="#f58020" />
+    <path d="M59 58 61 53 75 51 63 49 68 37C75 38 80 46 79 55L78 58Z" fill="#faae40" />
+  </g>
+  <text x="552" y="346" fill="#067361" font-weight="700">Cloudflare</text>
+
+  <g transform="translate(89 364) scale(0.75)">
+    <circle cx="40" cy="40" r="39" fill="#326893" />
+    <g fill="#326893" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M38 17C28 12 13 10 14 26 14 34 20 55 24 52L31 45C35 47 36 43 37 47L40 63Q44 70 50 64L53 52Q65 54 67 47L58 48 56 45Q67 29 65 21 62 11 46 15Z" />
+      <path d="M40 48Q36 47 33 49L27 51Q26 54 32 54 37 55 41 51M54 43Q56 51 66 47Q67 50 60 52L53 52" />
+      <path d="M30 44C31 38 27 33 28 28 29 10 50 10 56 27 48 25 47 29 50 36L54 43Q52 45 52 52C52 63 50 67 45 67 40 67 40 62 40 58L40 48Q40 44 36 44C33 44 30 46 29 43 28 41 27 37 28 33 34 27 38 32 37 37L36 44" />
+      <path d="M53 42Q57 40 56 34L56 27M33 34 34 34.5M52 30.5 53 30" />
+    </g>
+  </g>
+  <text x="119" y="446" text-anchor="middle" fill="#11243d" font-size="18" font-weight="700" letter-spacing="-0.38">PostgreSQL</text>
+  <text x="119" y="468" text-anchor="middle" font-size="14.7" font-weight="440">Stores rooms and pins</text>
+
+  <g transform="translate(338 364) scale(0.75)">
+    <circle cx="40" cy="40" r="39" fill="#101520" />
+    <path fill="#fff" d="M23 58V22H29L65 70 60 74 29 33V58Z M51 22H57V50L51 42Z" />
+  </g>
+  <text x="368" y="446" text-anchor="middle" fill="#11243d" font-size="18" font-weight="700" letter-spacing="-0.38">Next.js</text>
+  <text x="368" y="468" text-anchor="middle" font-size="14.7" font-weight="440">Calculates the route</text>
+
+  <g transform="translate(579 364) scale(0.75)">
+    <circle cx="40" cy="40" r="37" fill="#008778" />
+    <g stroke="#fff" fill="none" stroke-width="2.7">
+      <circle cx="40" cy="40" r="24" />
+      <ellipse cx="40" cy="40" rx="11" ry="24" />
+      <path d="M16 40H64M20 27Q40 33 60 27M20 53Q40 47 60 53" />
+    </g>
+  </g>
+  <text x="609" y="446" text-anchor="middle" fill="#11243d" font-size="18" font-weight="700" letter-spacing="-0.38">CDN</text>
+  <text x="609" y="468" text-anchor="middle" font-size="14.7" font-weight="440">Serves maps and images</text>
+  <path d="M328 394L159 394" stroke="#2b425c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#2b425c" transform="translate(159 394) rotate(180)" />
+  <text x="244" y="382" text-anchor="middle" fill="#2b425c" font-size="14.2" font-weight="550">Looks up rooms</text>
+
+  <g transform="translate(24 524) scale(0.45)">
+    <path d="M3 35 27 26 53 35 77 26V66L53 75 27 66 3 75Z" fill="#2475dd" stroke="#1b5fc3" stroke-width="2" stroke-linejoin="round" />
+    <path d="M4 36 27 27V65L4 73Z" fill="#93c5ff" />
+    <path d="M53 36 76 27V65L53 74Z" fill="#59a9fb" />
+    <path d="M4 58 27 49 53 58 76 49M15 69V54M66 31V53M27 49V66M53 58V74" stroke="#f1f8ff" stroke-width="3.2" fill="none" />
+    <path d="M40 53C36 48 20 34 20 22A20 20 0 0 1 60 22C60 34 44 48 40 53Z" stroke="#fff" stroke-width="3" fill="#164fbd" stroke-linejoin="round" />
+    <circle cx="40" cy="22" r="7.5" fill="#fff" />
+  </g>
+  <text x="73" y="548" fill="#11243d" font-size="16" font-weight="570">The map stays visible if a 360° view is late or missing.</text>
+</svg>

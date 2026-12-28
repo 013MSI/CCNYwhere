@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="452.5" viewBox="0 0 736 362"
+     role="img" aria-labelledby="title description" font-family="Segoe UI, Arial, sans-serif"
+     font-size="15" font-weight="450" fill="#3c536b">
+  <title id="title">What you can do on a place card</title>
+  <desc id="description">The place card shows published details, approved reviews and photos. Signed-in students can save a place privately or submit a review for moderation.</desc>
+  <rect width="736" height="362" rx="12" fill="#fff" />
+
+  <g transform="translate(186.5 21.5) scale(0.6375)">
+    <circle cx="40" cy="40" r="39" fill="#101520" />
+    <path fill="#fff" d="M23 58V22H29L65 70 60 74 29 33V58Z M51 22H57V50L51 42Z" />
+  </g>
+  <text x="252" y="42" fill="#11243d" font-size="18" font-weight="700" letter-spacing="-0.38">Next.js</text>
+  <text x="252" y="65">Shows place details and approved reviews</text>
+  <path d="M368 85V99M123 99H613" stroke="#2b425c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M123 99L123 119" stroke="#2b425c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#2b425c" transform="translate(123 119) rotate(90)" />
+
+  <rect x="14" y="129" width="218" height="188" fill="#e9f8f4" rx="12" stroke="#69b7a9" stroke-width="1.4" />
+  <text x="123" y="157" text-anchor="middle" fill="#067361" font-size="17.5" font-weight="700" letter-spacing="-0.38">Browse</text>
+
+  <g transform="translate(96.5 172.5) scale(0.6625)">
+    <circle cx="40" cy="40" r="37" fill="#008778" />
+    <g stroke="#fff" fill="none" stroke-width="2.7">
+      <circle cx="40" cy="40" r="24" />
+      <ellipse cx="40" cy="40" rx="11" ry="24" />
+      <path d="M16 40H64M20 27Q40 33 60 27M20 53Q40 47 60 53" />
+    </g>
+  </g>
+  <text x="123" y="250" text-anchor="middle" fill="#11243d" font-size="16.7" font-weight="700">Cloudflare CDN</text>
+  <text x="123" y="275" text-anchor="middle" font-size="14.7" font-weight="440">Serves approved photos</text>
+  <text x="123" y="295" text-anchor="middle" font-size="14.7" font-weight="440">for the place card.</text>
+  <path d="M368 99L368 119" stroke="#2b425c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#2b425c" transform="translate(368 119) rotate(90)" />
+
+  <rect x="259" y="129" width="218" height="188" fill="#eef5ff" rx="12" stroke="#7ea8e2" stroke-width="1.4" />
+  <text x="368" y="157" text-anchor="middle" fill="#155bb2" font-size="17.5" font-weight="700" letter-spacing="-0.38">Save privately</text>
+
+  <g transform="translate(341.5 172.5) scale(0.6625)">
+    <circle cx="40" cy="40" r="39" fill="#326893" />
+    <g fill="#326893" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M38 17C28 12 13 10 14 26 14 34 20 55 24 52L31 45C35 47 36 43 37 47L40 63Q44 70 50 64L53 52Q65 54 67 47L58 48 56 45Q67 29 65 21 62 11 46 15Z" />
+      <path d="M40 48Q36 47 33 49L27 51Q26 54 32 54 37 55 41 51M54 43Q56 51 66 47Q67 50 60 52L53 52" />
+      <path d="M30 44C31 38 27 33 28 28 29 10 50 10 56 27 48 25 47 29 50 36L54 43Q52 45 52 52C52 63 50 67 45 67 40 67 40 62 40 58L40 48Q40 44 36 44C33 44 30 46 29 43 28 41 27 37 28 33 34 27 38 32 37 37L36 44" />
+      <path d="M53 42Q57 40 56 34L56 27M33 34 34 34.5M52 30.5 53 30" />
+    </g>
+  </g>
+  <text x="368" y="250" text-anchor="middle" fill="#11243d" font-size="16.7" font-weight="700">PostgreSQL</text>
+  <text x="368" y="275" text-anchor="middle" font-size="14.7" font-weight="440">Adds the place to your</text>
+  <text x="368" y="295" text-anchor="middle" font-size="14.7" font-weight="440">private saved list.</text>
+  <path d="M613 99L613 119" stroke="#2b425c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#2b425c" transform="translate(613 119) rotate(90)" />
+
+  <rect x="504" y="129" width="218" height="188" fill="#f3f0ff" rx="12" stroke="#bdb2ee" stroke-width="1.4" />
+  <text x="613" y="157" text-anchor="middle" fill="#5441b2" font-size="17.5" font-weight="700" letter-spacing="-0.38">Write a review</text>
+
+  <g transform="translate(586.5 172.5) scale(0.6625)">
+    <circle cx="40" cy="40" r="38" fill="#317279" />
+    <path d="M20 24H53V60H20Z" fill="#d7fff9" />
+    <path d="M27 32H42M27 40H38M27 48H32" stroke="#317279" stroke-width="3" />
+    <path d="M37 54L40 43 60 21Q64 17 68 21T69 29L48 51Z" fill="#ffd789" stroke="#317279" stroke-width="2" />
+    <path d="M40 43L48 51M56 25L65 34" stroke="#317279" stroke-width="2" />
+  </g>
+  <text x="613" y="250" text-anchor="middle" fill="#11243d" font-size="16.7" font-weight="700">Moderator</text>
+  <text x="613" y="275" text-anchor="middle" font-size="14.7" font-weight="440">Checks the review before</text>
+  <text x="613" y="295" text-anchor="middle" font-size="14.7" font-weight="440">it becomes public.</text>
+  <text x="368" y="346" text-anchor="middle" font-size="15.2" font-weight="560">Sign in to save a place or submit a review.</text>
+</svg>

@@ -14,7 +14,7 @@ The root [`README.md`](../README.md) is the front door: what CCNYwhere is and wh
 | [`reference/`](reference/) | Facts: config, modules, data shapes, [branch names](reference/branch-naming.md), [docs areas](reference/docs-areas.md), [commit messages](reference/commit-messages.md), [pull requests](reference/pull-requests.md) | Reference |
 | [`runbooks/`](runbooks/) | What to do when something breaks | How-to |
 | [`decisions/`](decisions/) | Architecture Decision Records (ADRs) | Record (immutable once accepted) |
-| [`diagrams/`](diagrams/) | Mermaid (or PlantUML) source for diagrams | Source |
+| [`diagrams/`](diagrams/README.md) | Visual guide to the architecture, request lifecycle and routing | Index |
 | [`templates/`](templates/) | Copy-from templates for every doc type | Templates |
 | [`glossary.md`](glossary.md) | Project terms | Reference |
 

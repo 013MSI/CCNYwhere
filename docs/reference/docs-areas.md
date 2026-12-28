@@ -8,13 +8,19 @@ Area names are the same as branch areas in [`branch-naming.md`](branch-naming.md
 
 ## Current layout
 
-Keep those kind-folders flat:
+`explanation/` is split into `maps` and `routing`:
+
+```text
+docs/explanation/<area>/<page>.md
+```
+
+Other kind-folders stay flat until their indexes list two or more areas:
 
 ```text
 docs/<kind>/<page>.md
 ```
 
-Examples: `docs/how-to/update-a-floor.md`, `docs/reference/branch-naming.md`.
+Examples: `docs/how-to/update-a-floor.md`, `docs/reference/branch-naming.md`, `docs/explanation/maps/product-vision.md`.
 
 Every new page must declare one area in that folder’s `README.md` index. Do not create empty area folders ahead of time.
 

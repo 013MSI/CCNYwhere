@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="780" viewBox="0 0 736 624"
+     role="img" aria-labelledby="title description" font-family="Segoe UI, Arial, sans-serif"
+     font-size="15" font-weight="450" fill="#3c536b">
+  <title id="title">How a floor plan becomes a walkable route</title>
+  <desc id="description">An example floor shows checkpoint positions, walkable links and the resulting route. The router combines the published graph with the student’s endpoints and preferences.</desc>
+  <rect width="736" height="624" rx="12" fill="#fff" />
+
+  <rect x="14" y="12" width="708" height="34" fill="#f4f7fa" rx="7" />
+  <text x="26" y="34" font-weight="700">Illustrative floor plan</text>
+  <text x="708" y="34" text-anchor="end" font-size="14" font-weight="500">A single floor with rooms, stairs and an elevator.</text>
+
+  <g transform="translate(26 75)">
+    <rect width="192" height="152" fill="#f9fbfd" rx="1" />
+    <path d="M0 0H192V51H0ZM0 94H50V152H0ZM92 94H192V152H92Z" fill="#e3edf8" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M59 152H0V0H192V152H83M0 51H18M32 51H63M78 51H147M161 51H192M45 0V51M111 0V51M0 94H18M33 94H50V152M92 152V94H108M122 94H154M169 94H192M139 94V152" stroke="#8099b2" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M18 51V37Q32 37 32 51M63 51V37Q78 37 78 51M161 51V37Q147 37 147 51M18 94V108Q33 108 33 94" stroke="#9db2c7" stroke-width="1.25" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M102 107H129V139H102ZM115.5 108V138M160 108H180M160 113H180M160 118H180M160 123H180M160 128H180M160 133H180M160 138H180" stroke="#90a8c0" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M106 102L109 99L112 102M119 99L122 102L125 99" stroke="#7795af" stroke-width="1.35" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M0 0L-13 -22Q0 -31 13 -22Z" fill="#a8bdff" transform="translate(71 122) rotate(0)" />
+    <circle cx="71" cy="122" r="7" fill="#5441b2" stroke="#fff" stroke-width="2" />
+    <circle cx="71" cy="122" r="2" fill="#fff" />
+    <path d="M0 0L-13 -22Q0 -31 13 -22Z" fill="#a8bdff" transform="translate(71 73) rotate(90)" />
+    <circle cx="71" cy="73" r="7" fill="#5441b2" stroke="#fff" stroke-width="2" />
+    <circle cx="71" cy="73" r="2" fill="#fff" />
+    <path d="M0 0L-13 -22Q0 -31 13 -22Z" fill="#a8bdff" transform="translate(154 73) rotate(0)" />
+    <circle cx="154" cy="73" r="7" fill="#5441b2" stroke="#fff" stroke-width="2" />
+    <circle cx="154" cy="73" r="2" fill="#fff" />
+  </g>
+
+  <g transform="translate(272 75)">
+    <rect width="192" height="152" fill="#f9fbfd" rx="1" />
+    <path d="M0 0H192V51H0ZM0 94H50V152H0ZM92 94H192V152H92Z" fill="#e3edf8" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M59 152H0V0H192V152H83M0 51H18M32 51H63M78 51H147M161 51H192M45 0V51M111 0V51M0 94H18M33 94H50V152M92 152V94H108M122 94H154M169 94H192M139 94V152" stroke="#8099b2" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M18 51V37Q32 37 32 51M63 51V37Q78 37 78 51M161 51V37Q147 37 147 51M18 94V108Q33 108 33 94" stroke="#9db2c7" stroke-width="1.25" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M102 107H129V139H102ZM115.5 108V138M160 108H180M160 113H180M160 118H180M160 123H180M160 128H180M160 133H180M160 138H180" stroke="#90a8c0" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M106 102L109 99L112 102M119 99L122 102L125 99" stroke="#7795af" stroke-width="1.35" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M71 148V73H154V28M25 30V115M25 73H71V30M115 73V94M154 73H161V94" stroke="#8399ab" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="71" cy="147" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="71" cy="124" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="71" cy="73" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="154" cy="73" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="154" cy="29" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="154" cy="51" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="25" cy="51" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="25" cy="73" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="25" cy="94" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="71" cy="51" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="115" cy="73" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="115" cy="94" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="161" cy="94" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="25" cy="30" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="25" cy="115" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+    <circle cx="71" cy="30" r="4.1" fill="#067361" stroke="#fff" stroke-width="1.5" />
+  </g>
+
+  <g transform="translate(518 75)">
+    <rect width="192" height="152" fill="#f9fbfd" rx="1" />
+    <path d="M0 0H192V51H0ZM0 94H50V152H0ZM92 94H192V152H92Z" fill="#e3edf8" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M59 152H0V0H192V152H83M0 51H18M32 51H63M78 51H147M161 51H192M45 0V51M111 0V51M0 94H18M33 94H50V152M92 152V94H108M122 94H154M169 94H192M139 94V152" stroke="#8099b2" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M18 51V37Q32 37 32 51M63 51V37Q78 37 78 51M161 51V37Q147 37 147 51M18 94V108Q33 108 33 94" stroke="#9db2c7" stroke-width="1.25" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M102 107H129V139H102ZM115.5 108V138M160 108H180M160 113H180M160 118H180M160 123H180M160 128H180M160 133H180M160 138H180" stroke="#90a8c0" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M106 102L109 99L112 102M119 99L122 102L125 99" stroke="#7795af" stroke-width="1.35" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M71 148V73H154V28M25 30V115M25 73H71V30M115 73V94M154 73H161V94" stroke="#8399ab" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="71" cy="147" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="71" cy="124" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="71" cy="73" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="154" cy="73" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="154" cy="29" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="154" cy="51" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="25" cy="51" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="25" cy="73" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="25" cy="94" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="71" cy="51" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="115" cy="73" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="115" cy="94" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="161" cy="94" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="25" cy="30" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="25" cy="115" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <circle cx="71" cy="30" r="3.3" fill="#748fa8" stroke="#fff" stroke-width="1.5" />
+    <path d="M71 147V73H154V29" stroke="#ffffff" stroke-width="8" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M71 147V73H154V29" stroke="#1764ce" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="71" cy="147" r="6" fill="#fff" stroke="#1764ce" stroke-width="3" />
+    <path d="M99 67L107 73 99 79" stroke="#1764ce" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M154 33C151 29 144 23 144 17A10 10 0 0 1 164 17C164 23 157 30 154 33Z" stroke="#fff" stroke-width="1.5" fill="#067361" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="154" cy="17" r="3.5" fill="#fff" />
+  </g>
+  <path d="M227 147L263 147" stroke="#2b425c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#2b425c" transform="translate(263 147) rotate(0)" />
+  <path d="M473 147L509 147" stroke="#2b425c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#2b425c" transform="translate(509 147) rotate(0)" />
+  <text x="122" y="260" text-anchor="middle" fill="#5441b2" font-size="17" font-weight="700" letter-spacing="-0.38">Locate checkpoints</text>
+  <text x="368" y="260" text-anchor="middle" fill="#067361" font-size="17" font-weight="700" letter-spacing="-0.38">Connect the graph</text>
+  <text x="614" y="260" text-anchor="middle" fill="#155bb2" font-size="17" font-weight="700" letter-spacing="-0.38">Draw the route</text>
+  <text x="122" y="283" text-anchor="middle" font-size="14.5" font-weight="440">Mark 360° positions</text>
+  <text x="122" y="302" text-anchor="middle" font-size="14.5" font-weight="440">and capture headings.</text>
+  <text x="368" y="283" text-anchor="middle" font-size="14.5" font-weight="440">Link doors and junctions.</text>
+  <text x="368" y="302" text-anchor="middle" font-size="14.5" font-weight="440">Mark step-free paths.</text>
+  <text x="614" y="283" text-anchor="middle" font-size="14.5" font-weight="440">Follow the published path</text>
+  <text x="614" y="302" text-anchor="middle" font-size="14.5" font-weight="440">from entrance to room.</text>
+
+  <rect x="14" y="328" width="708" height="34" fill="#eef5ff" rx="7" />
+  <text x="26" y="350" fill="#155bb2" font-weight="700">How the router gets its inputs</text>
+  <text x="708" y="350" text-anchor="end" font-size="14" font-weight="500">Only published data is available for student routes.</text>
+
+  <rect x="14" y="382" width="243" height="83" fill="#eef5ff" rx="12" stroke="#7ea8e2" stroke-width="1.4" />
+
+  <rect x="14" y="489" width="243" height="83" fill="#f3f0ff" rx="12" stroke="#bdb2ee" stroke-width="1.4" />
+
+  <g transform="translate(25 405) scale(0.45)">
+    <path d="M11 59L33 25 68 15 56 62 33 25M11 59L56 62" stroke="#5995da" stroke-width="4" fill="none" />
+    <g stroke="#fff" stroke-width="3" fill="#1863bd">
+      <circle cx="11" cy="59" r="10" />
+      <circle cx="33" cy="25" r="11" />
+      <circle cx="68" cy="15" r="10" />
+      <circle cx="56" cy="62" r="11" />
+    </g>
+  </g>
+  <text x="72" y="409" fill="#11243d" font-size="16" font-weight="700">Published graph</text>
+  <text x="72" y="429" font-size="14" font-weight="440">Validate the draft, publish</text>
+  <text x="72" y="447" font-size="14" font-weight="440">and refresh the cache.</text>
+
+  <g transform="translate(25 512) scale(0.45)">
+    <rect x="17" y="2" width="46" height="76" rx="10" fill="#4438a2" />
+    <rect x="21.5" y="7" width="37" height="62" rx="6" fill="#f3f1ff" />
+    <path d="M32 7h16" stroke="#4438a2" stroke-width="6" stroke-linecap="round" />
+    <circle cx="40" cy="73" r="2" fill="#fff" />
+    <path d="M27 57H36V40H48" stroke="#7560de" stroke-width="5" fill="none" stroke-linejoin="round" />
+    <path d="M44 43Q32 30 35 24A10 10 0 0 1 54 25Q55 31 44 43" fill="#5141bb" />
+    <circle cx="44" cy="27" r="3.5" fill="#fff" />
+    <circle cx="28" cy="57" r="4.6" stroke="#5441c0" stroke-width="2.4" fill="#fff" />
+  </g>
+  <text x="72" y="516" fill="#11243d" font-size="16" font-weight="700">Student choices</text>
+  <text x="72" y="536" font-size="14" font-weight="440">Start, destination and</text>
+  <text x="72" y="554" font-size="14" font-weight="440">route preferences</text>
+  <path d="M267 423L304 423L304 466L338 466" stroke="#155bb2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#155bb2" transform="translate(338 466) rotate(0)" />
+  <path d="M267 530L304 530L304 490L338 490" stroke="#5441b2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#5441b2" transform="translate(338 490) rotate(0)" />
+
+  <g transform="translate(356 438) scale(0.775)">
+    <circle cx="40" cy="40" r="39" fill="#101520" />
+    <path fill="#fff" d="M23 58V22H29L65 70 60 74 29 33V58Z M51 22H57V50L51 42Z" />
+  </g>
+  <text x="387" y="522" text-anchor="middle" fill="#11243d" font-size="16.5" font-weight="700">Next.js router</text>
+  <text x="387" y="544" text-anchor="middle" font-size="14.7" font-weight="440">Compute one path</text>
+  <path d="M431 469L558 469" stroke="#2b425c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#2b425c" transform="translate(558 469) rotate(0)" />
+  <text x="494" y="456" text-anchor="middle" fill="#2b425c" font-size="14" font-weight="600">Route data</text>
+
+  <g transform="translate(598.5 435.5) scale(0.8375)">
+    <path d="M3 35 27 26 53 35 77 26V66L53 75 27 66 3 75Z" fill="#2475dd" stroke="#1b5fc3" stroke-width="2" stroke-linejoin="round" />
+    <path d="M4 36 27 27V65L4 73Z" fill="#93c5ff" />
+    <path d="M53 36 76 27V65L53 74Z" fill="#59a9fb" />
+    <path d="M4 58 27 49 53 58 76 49M15 69V54M66 31V53M27 49V66M53 58V74" stroke="#f1f8ff" stroke-width="3.2" fill="none" />
+    <path d="M40 53C36 48 20 34 20 22A20 20 0 0 1 60 22C60 34 44 48 40 53Z" stroke="#fff" stroke-width="3" fill="#164fbd" stroke-linejoin="round" />
+    <circle cx="40" cy="22" r="7.5" fill="#fff" />
+  </g>
+  <text x="632" y="524.5" text-anchor="middle" fill="#11243d" font-size="16.5" font-weight="700">Phone</text>
+  <text x="632" y="546.5" text-anchor="middle" font-size="14.7" font-weight="440">Map and arrows</text>
+  <text x="368" y="601" text-anchor="middle" font-size="14.4" font-weight="540">A routing error blocks publication. A missing 360° view leaves the map usable.</text>
+</svg>

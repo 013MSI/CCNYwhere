@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="791.25" viewBox="0 0 736 633"
+     role="img" aria-labelledby="title description" font-family="Segoe UI, Arial, sans-serif"
+     font-size="15" font-weight="450" fill="#3c536b">
+  <title id="title">What stays inside the app and what crosses the network</title>
+  <desc id="description">Better Auth and the graph cache run inside Next.js. PostgreSQL stores records. The CDN reads published files from R2. Student uploads and moderator reads use signed links to private R2.</desc>
+  <rect width="736" height="633" rx="12" fill="#fff" />
+  <path d="M180 12H709Q723 12 723 26V211Q723 225 709 225H450Q436 225 436 239V277Q436 291 422 291H180Q166 291 166 277V26Q166 12 180 12Z" fill="#eef5ff" stroke="#7ea8e2" stroke-width="1.4" />
+
+  <g transform="translate(180 23) scale(0.275)">
+    <path d="M25 9H46L25 72H3Z" fill="#0671bb" />
+    <path d="M25 50H62L77 72H53Z" fill="#07569d" />
+    <path d="M35 9H56L77 72H56Z" fill="#159ee8" />
+  </g>
+  <text x="210" y="39" fill="#155bb2" font-weight="700">Azure Container Apps and Azure Database for PostgreSQL</text>
+
+  <rect x="185" y="55" width="227" height="218" fill="#ffffff" rx="11" stroke="#6293d6" stroke-width="1.4" />
+
+  <g transform="translate(197.5 64.5) scale(0.4875)">
+    <circle cx="40" cy="40" r="39" fill="#101520" />
+    <path fill="#fff" d="M23 58V22H29L65 70 60 74 29 33V58Z M51 22H57V50L51 42Z" />
+  </g>
+  <text x="248" y="82" fill="#11243d" font-size="18" font-weight="700" letter-spacing="-0.38">Next.js app</text>
+  <text x="248" y="102" font-size="14">At least one replica</text>
+  <path d="M197 118H400" stroke="#ccdcec" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+
+  <g transform="translate(198 137) scale(0.4)">
+    <path d="M40 3Q56 14 72 14V35Q72 61 40 76Q8 61 8 35V14Q24 14 40 3" fill="#1e64c3" />
+    <path d="M23 39L35 51 56 27" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  </g>
+  <text x="241" y="148.5" fill="#11243d" font-weight="700">Better Auth</text>
+  <text x="241" y="168.5" font-size="14" font-weight="440">Accounts and sessions</text>
+
+  <g transform="translate(198 208) scale(0.4)">
+    <path d="M11 59L33 25 68 15 56 62 33 25M11 59L56 62" stroke="#5995da" stroke-width="4" fill="none" />
+    <g stroke="#fff" stroke-width="3" fill="#1863bd">
+      <circle cx="11" cy="59" r="10" />
+      <circle cx="33" cy="25" r="11" />
+      <circle cx="68" cy="15" r="10" />
+      <circle cx="56" cy="62" r="11" />
+    </g>
+  </g>
+  <text x="241" y="210" fill="#11243d" font-weight="700">Router and cache</text>
+  <text x="241" y="230" font-size="14" font-weight="440">Published graph in</text>
+  <text x="241" y="248" font-size="14" font-weight="440">each replica’s memory</text>
+
+  <g transform="translate(48.5 44.5) scale(0.6875)">
+    <rect x="17" y="2" width="46" height="76" rx="10" fill="#4438a2" />
+    <rect x="21.5" y="7" width="37" height="62" rx="6" fill="#f3f1ff" />
+    <path d="M32 7h16" stroke="#4438a2" stroke-width="6" stroke-linecap="round" />
+    <circle cx="40" cy="73" r="2" fill="#fff" />
+    <path d="M27 57H36V40H48" stroke="#7560de" stroke-width="5" fill="none" stroke-linejoin="round" />
+    <path d="M44 43Q32 30 35 24A10 10 0 0 1 54 25Q55 31 44 43" fill="#5141bb" />
+    <circle cx="44" cy="27" r="3.5" fill="#fff" />
+    <circle cx="28" cy="57" r="4.6" stroke="#5441c0" stroke-width="2.4" fill="#fff" />
+  </g>
+  <text x="76" y="123" text-anchor="middle" fill="#11243d" font-size="16.5" font-weight="700">Student</text>
+
+  <g transform="translate(50.5 170.5) scale(0.6375)">
+    <circle cx="40" cy="40" r="38" fill="#317279" />
+    <path d="M20 24H53V60H20Z" fill="#d7fff9" />
+    <path d="M27 32H42M27 40H38M27 48H32" stroke="#317279" stroke-width="3" />
+    <path d="M37 54L40 43 60 21Q64 17 68 21T69 29L48 51Z" fill="#ffd789" stroke="#317279" stroke-width="2" />
+    <path d="M40 43L48 51M56 25L65 34" stroke="#317279" stroke-width="2" />
+  </g>
+  <text x="76" y="243" text-anchor="middle" fill="#11243d" font-size="16.5" font-weight="700">Team</text>
+  <path d="M108 74L174 74" stroke="#2b425c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#2b425c" transform="translate(174 74) rotate(0)" />
+  <text x="134" y="62" text-anchor="middle" fill="#2b425c" font-size="14" font-weight="570">HTTPS</text>
+  <path d="M112 196L174 196" stroke="#2b425c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#2b425c" transform="translate(174 196) rotate(0)" />
+  <text x="136" y="184" text-anchor="middle" fill="#2b425c" font-size="14" font-weight="570">HTTPS</text>
+
+  <g transform="translate(586 58) scale(0.7)">
+    <circle cx="40" cy="40" r="39" fill="#326893" />
+    <g fill="#326893" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M38 17C28 12 13 10 14 26 14 34 20 55 24 52L31 45C35 47 36 43 37 47L40 63Q44 70 50 64L53 52Q65 54 67 47L58 48 56 45Q67 29 65 21 62 11 46 15Z" />
+      <path d="M40 48Q36 47 33 49L27 51Q26 54 32 54 37 55 41 51M54 43Q56 51 66 47Q67 50 60 52L53 52" />
+      <path d="M30 44C31 38 27 33 28 28 29 10 50 10 56 27 48 25 47 29 50 36L54 43Q52 45 52 52C52 63 50 67 45 67 40 67 40 62 40 58L40 48Q40 44 36 44C33 44 30 46 29 43 28 41 27 37 28 33 34 27 38 32 37 37L36 44" />
+      <path d="M53 42Q57 40 56 34L56 27M33 34 34 34.5M52 30.5 53 30" />
+    </g>
+  </g>
+  <text x="614" y="135" text-anchor="middle" fill="#11243d" font-size="17" font-weight="700" letter-spacing="-0.38">PostgreSQL</text>
+  <text x="614" y="157" text-anchor="middle" font-size="14" font-weight="440">Catalog, drafts, versions</text>
+  <text x="614" y="176" text-anchor="middle" font-size="14" font-weight="440">Accounts, reviews, feed</text>
+  <text x="614" y="195" text-anchor="middle" font-size="14" font-weight="440">and photo metadata</text>
+  <path d="M423 96L575 96" stroke="#2b425c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#2b425c" transform="translate(575 96) rotate(0)" />
+  <text x="498" y="66" text-anchor="middle" fill="#2b425c" font-size="14" font-weight="570">SQL over TLS</text>
+  <text x="498" y="85" text-anchor="middle" fill="#2b425c" font-size="14" font-weight="570">Port 5432</text>
+
+  <g transform="translate(551 251.5) scale(0.5125)">
+    <rect x="4" y="4" width="72" height="72" rx="17" fill="#131923" />
+    <path d="M21 17H42C53 17 60 23 60 33Q60 44 49 48L62 63H49L30 40H42C47 40 50 37 50 33S47 26 42 26H31V63H21Z" fill="#fff" />
+  </g>
+  <text x="603" y="267.5" fill="#11243d" font-size="16" font-weight="700">Resend</text>
+  <text x="603" y="287.5" font-size="14" font-weight="440">Account email</text>
+  <path d="M423 129L472 129L472 272L540 272" stroke="#2b425c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#2b425c" transform="translate(540 272) rotate(0)" />
+  <text x="505" y="260" text-anchor="middle" fill="#2b425c" font-size="14" font-weight="560">Email</text>
+
+  <rect x="12" y="313" width="712" height="307" fill="#e9f8f4" rx="12" stroke="#69b7a9" stroke-width="1.4" />
+
+  <g transform="translate(24 321) scale(0.45)">
+    <path d="M1 57C1 50 5 45 12 44A12 12 0 0 1 29 31 20 20 0 0 1 67 37L62 49 35 50 59 52 56 58H2Z" fill="#f58020" />
+    <path d="M59 58 61 53 75 51 63 49 68 37C75 38 80 46 79 55L78 58Z" fill="#faae40" />
+  </g>
+  <text x="67" y="345" fill="#067361" font-weight="700">Cloudflare</text>
+  <text x="704" y="345" text-anchor="end" fill="#067361" font-size="14" font-weight="510">Next.js writes versioned files to the published bucket.</text>
+
+  <g transform="translate(79 362) scale(0.575)">
+    <rect x="17" y="2" width="46" height="76" rx="10" fill="#4438a2" />
+    <rect x="21.5" y="7" width="37" height="62" rx="6" fill="#f3f1ff" />
+    <path d="M32 7h16" stroke="#4438a2" stroke-width="6" stroke-linecap="round" />
+    <circle cx="40" cy="73" r="2" fill="#fff" />
+    <path d="M27 57H36V40H48" stroke="#7560de" stroke-width="5" fill="none" stroke-linejoin="round" />
+    <path d="M44 43Q32 30 35 24A10 10 0 0 1 54 25Q55 31 44 43" fill="#5141bb" />
+    <circle cx="44" cy="27" r="3.5" fill="#fff" />
+    <circle cx="28" cy="57" r="4.6" stroke="#5441c0" stroke-width="2.4" fill="#fff" />
+  </g>
+  <text x="102" y="429" text-anchor="middle" fill="#11243d" font-size="16" font-weight="700">Browser</text>
+  <text x="102" y="449" text-anchor="middle" font-size="14" font-weight="460">Public files</text>
+
+  <g transform="translate(345 362) scale(0.575)">
+    <circle cx="40" cy="40" r="37" fill="#008778" />
+    <g stroke="#fff" fill="none" stroke-width="2.7">
+      <circle cx="40" cy="40" r="24" />
+      <ellipse cx="40" cy="40" rx="11" ry="24" />
+      <path d="M16 40H64M20 27Q40 33 60 27M20 53Q40 47 60 53" />
+    </g>
+  </g>
+  <text x="368" y="429" text-anchor="middle" fill="#11243d" font-size="16" font-weight="700">CDN</text>
+  <text x="368" y="449" text-anchor="middle" font-size="14" font-weight="460">Custom domain</text>
+
+  <g transform="translate(607 362) scale(0.575)">
+    <path d="M40 3 74 21 40 39 6 21Z" fill="#ffb049" />
+    <path d="M6 25 38 42V78L6 60Z" fill="#f78827" />
+    <path d="M74 25 42 42V78L74 60Z" fill="#d95711" />
+    <path d="M22 12 55 31M56 12 23 31" fill="none" stroke="#ffdb9a" stroke-width="3" />
+  </g>
+  <text x="630" y="429" text-anchor="middle" fill="#11243d" font-size="16" font-weight="700">Published R2</text>
+  <text x="630" y="449" text-anchor="middle" font-size="14" font-weight="460">Approved media</text>
+  <path d="M140 385L332 385" stroke="#067361" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#067361" transform="translate(332 385) rotate(0)" />
+  <text x="235" y="374" text-anchor="middle" fill="#067361" font-size="14" font-weight="570">Request a file</text>
+  <path d="M404 385L593 385" stroke="#067361" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#067361" transform="translate(593 385) rotate(0)" />
+  <text x="498" y="374" text-anchor="middle" fill="#067361" font-size="14" font-weight="570">On cache miss</text>
+  <path d="M28 465H708" stroke="#a2cec6" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <text x="368" y="490" text-anchor="middle" fill="#067361" font-size="14.5" font-weight="580">Next.js issues short-lived links for private uploads and review.</text>
+
+  <g transform="translate(79 510) scale(0.575)">
+    <rect x="17" y="2" width="46" height="76" rx="10" fill="#4438a2" />
+    <rect x="21.5" y="7" width="37" height="62" rx="6" fill="#f3f1ff" />
+    <path d="M32 7h16" stroke="#4438a2" stroke-width="6" stroke-linecap="round" />
+    <circle cx="40" cy="73" r="2" fill="#fff" />
+    <path d="M27 57H36V40H48" stroke="#7560de" stroke-width="5" fill="none" stroke-linejoin="round" />
+    <path d="M44 43Q32 30 35 24A10 10 0 0 1 54 25Q55 31 44 43" fill="#5141bb" />
+    <circle cx="44" cy="27" r="3.5" fill="#fff" />
+    <circle cx="28" cy="57" r="4.6" stroke="#5441c0" stroke-width="2.4" fill="#fff" />
+  </g>
+  <text x="102" y="577" text-anchor="middle" fill="#11243d" font-size="16" font-weight="700">Student</text>
+  <text x="102" y="597" text-anchor="middle" font-size="14" font-weight="460">Upload a photo</text>
+
+  <g transform="translate(345 510) scale(0.575)">
+    <path d="M23 37V25A17 17 0 0 1 57 25V37" stroke="#82440a" stroke-width="7" fill="none" />
+    <rect x="10" y="30" width="60" height="43" rx="8" fill="#ec8b23" />
+    <path d="M40 47V58" stroke="#722d08" stroke-width="6" stroke-linecap="round" />
+    <circle cx="40" cy="47" r="5.7" fill="#722d08" />
+  </g>
+  <text x="368" y="577" text-anchor="middle" fill="#11243d" font-size="16" font-weight="700">Private R2</text>
+  <text x="368" y="597" text-anchor="middle" font-size="14" font-weight="460">Pending photos</text>
+
+  <g transform="translate(607 510) scale(0.575)">
+    <circle cx="40" cy="40" r="38" fill="#317279" />
+    <path d="M20 24H53V60H20Z" fill="#d7fff9" />
+    <path d="M27 32H42M27 40H38M27 48H32" stroke="#317279" stroke-width="3" />
+    <path d="M37 54L40 43 60 21Q64 17 68 21T69 29L48 51Z" fill="#ffd789" stroke="#317279" stroke-width="2" />
+    <path d="M40 43L48 51M56 25L65 34" stroke="#317279" stroke-width="2" />
+  </g>
+  <text x="630" y="577" text-anchor="middle" fill="#11243d" font-size="16" font-weight="700">Moderator</text>
+  <text x="630" y="597" text-anchor="middle" font-size="14" font-weight="460">Inspect a photo</text>
+  <path d="M140 533L332 533" stroke="#894709" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#894709" transform="translate(332 533) rotate(0)" />
+  <text x="236" y="522" text-anchor="middle" fill="#894709" font-size="14" font-weight="580">Signed PUT</text>
+  <path d="M593 533L404 533" stroke="#894709" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M-9 -4.5L1 0L-9 4.5Z" fill="#894709" transform="translate(404 533) rotate(180)" />
+  <text x="498" y="522" text-anchor="middle" fill="#894709" font-size="14" font-weight="580">Signed GET</text>
+</svg>
