@@ -149,3 +149,93 @@ a {
   text-align: center;
   font: 600 13px system-ui;
 }
+[hidden] {
+  display: none !important;
+}
+#planner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: end;
+  padding: 16px 3%;
+  background: white;
+  border-bottom: 1px solid #dae1e8;
+}
+#planner label {
+  flex: 1;
+  min-width: 155px;
+  color: #465469;
+  font-size: 13px;
+  font-weight: 600;
+}
+#planner select {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  font-weight: 400;
+  font-size: 15px;
+  color: #172639;
+}
+#levels {
+  margin-top: 14px;
+  gap: 6px;
+}
+#levels:empty {
+  display: none;
+}
+#levels button,
+#pick button {
+  font-size: 13px;
+  padding: 6px 12px;
+}
+#pick {
+  margin-bottom: 12px;
+}
+#journey {
+  border-bottom: 1px solid #dae1e8;
+  padding-bottom: 10px;
+  margin-bottom: 18px;
+}
+#summary {
+  font-size: 18px;
+  color: #2346b5;
+}
+#steps {
+  padding-left: 22px;
+}
+#steps li {
+  padding: 4px 0 5px 4px;
+  line-height: 1.4;
+  font-size: 14px;
+}
+#steps li::marker {
+  font-weight: 700;
+  color: #2346b5;
+}
+#view {
+  background: linear-gradient(160deg, #f4f8fb, #edf2f8);
+}
+@media (max-width: 650px) {
+  #planner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  #swap {
+    grid-area: 1/2/3/3;
+    align-self: center;
+  }
+  #planner label {
+    grid-column: 1;
+    min-width: 0;
+  }
+  #planner label:last-of-type {
+    grid-column: 1/-1;
+  }
+}
+
+#view {
+  touch-action: pan-y;
+}
+#stage.orbit #view {
+  touch-action: none;
+}

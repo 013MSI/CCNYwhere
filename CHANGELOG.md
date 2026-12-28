@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Preview same-floor and multi-floor routes with directional arrows, landmark directions and configurable stair and elevator stops. See [route setup](docs/how-to/build-a-walkthrough-review.md#preview-routes-across-floors).
+
 - Local walkthrough processing and an offline editor for reviewing sparse scans and correcting labels in 2D and 3D. See the [workflow](docs/how-to/build-a-walkthrough-review.md).
 
 - Documentation tree under `docs/`, with a portal, Diátaxis-style folders, diagram source, and templates for every doc type.

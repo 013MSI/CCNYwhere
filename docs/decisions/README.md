@@ -59,3 +59,4 @@ The `#` title is a short phrase that names the decision, for example `Use OpenAP
 | --- | --- | --- |
 | [0001](0001-documentation-layout-and-record-formats.md) | Documentation layout and record formats | accepted |
 | [0002](0002-separate-video-processing-and-review.md) | Separate video processing from browser review | accepted |
+| [0003](0003-route-between-declared-floor-stops.md) | Route between declared floor stops | accepted |

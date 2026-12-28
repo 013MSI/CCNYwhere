@@ -71,6 +71,29 @@ Use a phone recording to create a local 2D and 3D schematic with editable labels
 
 8. Click a marker to review the source frame. Double-click to edit. Enter or clicking away saves to both views. Escape cancels. Use **Export labels** before changing browsers or paths. Use **Import labels** to restore the file, or pass `--labels videos/review-labels.json` to the build command to seed the page. Existing browser edits take precedence over embedded labels.
 
+## Preview routes across floors
+
+To enable the planner, add a `routing` property to the layout from step 6 before building. This example duplicates the same hallway across three floors. The stairs serve all three.
+
+```json
+{
+  "routing": {
+    "floors": ["Floor 1", "Floor 2", "Floor 3"],
+    "source": 2,
+    "walks": [[[2, 1, "D01"], [7, 1, "Stairs"]]],
+    "connectors": {
+      "Stairs": {"type": "stairs", "stops": [0, 1, 2]}
+    }
+  }
+}
+```
+
+- List floors from lowest to highest. The first index is zero. `source` identifies the floor with recorded frames. Other floors start with independent temporary labels. Keep the floor order stable once you have saved edits.
+- Each walk connects consecutive coordinates in both directions. Repeat a coordinate at a junction to connect walks. Attach each marker once by adding its ID after the coordinates of its hallway approach. Use `D01` for numeric marker 1. Check that every segment, including the short approach to a door, lies inside the hall.
+- Use `stairs` or `elevator` for each connector. List only actual stops. For example, an elevator with `[0, 2]` bypasses Floor 2. Add a marker and a corresponding approach for each additional connector. Rebuild after changing the layout.
+- Select **Start location** and **Destination room**, or select markers and use **Start here** and **End here**. Choose a floor-change preference and press **Show route**. **Route floors** displays the 2D plans in travel order. In **3D model**, select a floor to reveal its door labels. Blue arrows show the walking direction and purple lines show floor changes.
+- Routes use schematic distances and a cost of four layout units per floor. The directions assume you start facing into the hallway. These previews cannot establish travel times, accessibility or safe routes.
+
 ## Check the result
 
 Switch between the map and model, reload and confirm that the edit persists. Check each available scan in **Scan points**. Run `git status --short` to verify that the recording, labels and generated files stay private.

@@ -11,6 +11,22 @@
     <strong>CCNYwhere <small> / &nbsp; Walkthrough review</small></strong
     ><span><span id="floor"></span> &nbsp; · &nbsp; Local review</span>
   </header>
+  <form id="planner" hidden>
+    <label>Start location<select id="start"></select></label>
+    <button type="button" id="swap" aria-label="Swap start and destination">
+      ⇄
+    </button>
+    <label>Destination room<select id="end"></select></label>
+    <label
+      >Floor changes<select id="preference">
+        <option value="any">Any connection</option>
+        <option value="stairs">Stairs only</option>
+        <option value="elevator">Elevator only</option>
+      </select></label
+    >
+    <button class="primary">Show route</button
+    ><button id="clear" type="button">Clear</button>
+  </form>
   <main>
     <section>
       <nav>
@@ -18,6 +34,7 @@
         ><button id="scan">Scan points</button
         ><button id="reset">Reset view</button>
       </nav>
+      <div id="levels" class="row"></div>
       <p id="hint" class="muted"></p>
       <select id="part" hidden></select>
       <div id="stage">
@@ -34,14 +51,29 @@
       <div id="legend" class="row">
         <span style="color: #935200">● Unidentified</span>
         <span style="color: #096660">● Landmark or labeled</span>
-        <span id="count"></span>
+        <span id="count"></span
+        ><span id="routeKey" hidden
+          ><b style="color: #00815a">A Start</b> ·
+          <b style="color: #d13950">B End</b> ·
+          <b style="color: #7536ce">Floor change</b></span
+        >
       </div>
       <p class="muted" id="note"></p>
     </section>
     <aside>
+      <div id="journey" hidden aria-live="polite">
+        <small>ROUTE PREVIEW</small>
+        <h2 id="summary"></h2>
+        <ol id="steps"></ol>
+      </div>
+
       <small>REVIEW LOCATION</small>
       <h2 id="title"></h2>
       <select id="choice"></select>
+      <div class="row" id="pick" hidden>
+        <button id="fromHere">Start here</button
+        ><button id="toHere">End here</button>
+      </div>
       <a id="full" target="_blank"
         ><img id="photo" alt="Walkthrough frame"
       /></a>

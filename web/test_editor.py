@@ -40,6 +40,49 @@ def _test_editor(root: Path) -> None:
         page.fill("#label", "new")
         page.click("#title")
         assert page.evaluate("hits[0].t") == "new"
+        # The stairs stop on the middle floor, where the elevator starts.
+        layout["doors"].extend([
+            ["Stairs", 1, 0, 100, "Stairs", "x"],
+            ["Lift", 3, 0, 100, "Lift", "x"],
+            [2, 4, 1, 100, "Second door", "y"],
+        ])
+        layout["routing"] = {
+            "floors": ["Lower", "Middle", "Upper"],
+            "source": 2,
+            "walks": [[[0.5, 1, "D01"], [1, 1, "Stairs"], [3, 1, "Lift"], [3.5, 1, "D02"]]],
+            "connectors": {
+                "Stairs": {"type": "stairs", "stops": [0, 1]},
+                "Lift": {"type": "elevator", "stops": [1, 2]},
+            },
+        }
+        (root / "layout.json").write_text(json.dumps(layout))
+        subprocess.run([sys.executable, build, root], check=True)
+        page.reload()
+        assert page.input_value("#label") == "new"
+        page.select_option("#start", "0,0")
+        page.select_option("#end", "2,3")
+        page.click("#planner .primary")
+        assert "Stairs up to Middle" in page.inner_text("#steps")
+        assert "Lift up to Upper" in page.inner_text("#steps")
+        assert page.evaluate("new Set(hits.map(h=>h.f)).size") == 3
+        assert page.input_value("#label") == ""
+        page.fill("#label", "Lobby")
+        page.press("#label", "Enter")
+        assert "Lobby" in page.inner_text("#steps")
+        page.click("#model")
+        assert page.evaluate("new Set(hits.map(h=>h.f)).size") == 3
+        page.click("#swap")
+        assert "Lift down to Middle" in page.inner_text("#steps")
+        page.select_option("#preference", "elevator")
+        assert "No route" in page.inner_text("#summary")
+        assert page.evaluate("path.length") == 0
+        page.select_option("#end", "2,0")
+        assert "new" in page.inner_text("#steps")
+        assert page.evaluate("path.every(n=>n.f===2) && path.length>1")
+        page.select_option("#end", "2,3")
+        assert "already" in page.inner_text("#steps")
+        page.click("#clear")
+        assert page.is_hidden("#journey")
         browser.close()
 
 
