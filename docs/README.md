@@ -6,6 +6,8 @@ The root [`README.md`](../README.md) is the front door: what CCNYwhere is and wh
 
 ## Where things live
 
+Start with [Build a walkthrough review](how-to/build-a-walkthrough-review.md) to process a recording and edit labels.
+
 | Path | What it is | Kind |
 | --- | --- | --- |
 | [`architecture.md`](architecture.md) | System map, C4 diagrams, components, data, runtime | Explanation (living) |

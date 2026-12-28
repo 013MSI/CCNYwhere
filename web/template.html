@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>CCNYwhere</title>
+  <style>
+    /* STYLE */
+  </style>
+  <header>
+    <strong>CCNYwhere <small> / &nbsp; Walkthrough review</small></strong
+    ><span><span id="floor"></span> &nbsp; · &nbsp; Local review</span>
+  </header>
+  <main>
+    <section>
+      <nav>
+        <button id="plan">2D map</button><button id="model">3D model</button
+        ><button id="scan">Scan points</button
+        ><button id="reset">Reset view</button>
+      </nav>
+      <p id="hint" class="muted"></p>
+      <select id="part" hidden></select>
+      <div id="stage">
+        <canvas id="view"></canvas
+        ><input
+          hidden
+          id="quickLabel"
+          maxlength="32"
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="Edit marker label"
+        />
+      </div>
+      <div id="legend" class="row">
+        <span style="color: #935200">● Unidentified</span>
+        <span style="color: #096660">● Landmark or labeled</span>
+        <span id="count"></span>
+      </div>
+      <p class="muted" id="note"></p>
+    </section>
+    <aside>
+      <small>REVIEW LOCATION</small>
+      <h2 id="title"></h2>
+      <select id="choice"></select>
+      <a id="full" target="_blank"
+        ><img id="photo" alt="Walkthrough frame"
+      /></a>
+      <p id="info"></p>
+      <form id="edit">
+        <label
+          >Door or landmark label<input
+            id="label"
+            maxlength="32"
+            placeholder="Enter a label"
+            autocomplete="off"
+        /></label>
+      </form>
+      <p id="status" role="status"></p>
+    </aside>
+  </main>
+  <footer>
+    <span
+      >Saved in this browser when available. Export a backup before moving files
+      or clearing browser data.</span
+    >
+    <div class="row">
+      <button id="backup">Export labels</button
+      ><button id="restore">Import labels</button
+      ><input hidden id="file" type="file" accept=".json" />
+    </div>
+  </footer>
+  <script type="application/json" id="data">
+    REVIEW_DATA
+  </script>
+  <script>
+    /* SCRIPT */
+  </script>
+</html>

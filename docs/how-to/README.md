@@ -8,4 +8,4 @@ Copy [`../templates/how-to.md`](../templates/how-to.md) to add a guide. Name the
 
 | Page | Area | What it covers |
 | --- | --- | --- |
-| — | — | No how-to guides yet. Add the first one when there is a real task to document, such as running the app or updating a floor map. |
+| [Build a walkthrough review](build-a-walkthrough-review.md) | maps | Extract frames, inspect sparse scans and edit labels locally. |

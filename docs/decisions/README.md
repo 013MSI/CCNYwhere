@@ -58,3 +58,4 @@ The `#` title is a short phrase that names the decision, for example `Use OpenAP
 | ADR | Title | Status |
 | --- | --- | --- |
 | [0001](0001-documentation-layout-and-record-formats.md) | Documentation layout and record formats | accepted |
+| [0002](0002-separate-video-processing-and-review.md) | Separate video processing from browser review | accepted |
